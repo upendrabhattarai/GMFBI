@@ -1,0 +1,1980 @@
+ 15.83	494	494	U	0	unclassified
+ 84.17	2626	395	R	1	root
+ 54.07	1687	0	R1	131567	  cellular organisms
+ 54.07	1687	124	D	2157	    Archaea
+ 41.09	1282	11	K	3366610	      Methanobacteriati
+ 39.78	1241	80	P	28890	        Methanobacteriota
+ 29.23	912	37	P1	2290931	          Stenosarchaea group
+ 19.46	607	0	C	183963	            Halobacteria
+ 19.46	607	45	O	2235	              Halobacteriales
+  5.54	173	6	F	1644056	                Haloferacaceae
+  1.15	36	2	G	56688	                  Halorubrum
+  0.42	13	1	G1	2642239	                    unclassified Halorubrum
+  0.10	3	3	S	2836432	                      Halorubrum sp. 2020YC2
+  0.06	2	2	S	1853699	                      Halorubrum sp. CBA1229
+  0.06	2	2	S	2497325	                      Halorubrum sp. BOL3-1
+  0.03	1	1	S	634157	                      Halorubrum sp. PV6
+  0.03	1	1	S	1089759	                      Halorubrum sp. s5a-3
+  0.03	1	1	S	1089760	                      Halorubrum sp. s5a-4
+  0.03	1	1	S	2527867	                      Halorubrum sp. DM2
+  0.03	1	1	S	3063331	                      Halorubrum sp. IT-4
+  0.10	3	0	S	2247	                    Halorubrum lacusprofundi
+  0.10	3	3	S1	416348	                      Halorubrum lacusprofundi ATCC 49239
+  0.10	3	3	S	2248	                    Halorubrum saccharovorum
+  0.10	3	3	S	425309	                    Halorubrum ejinorense
+  0.10	3	3	S	2739057	                    Halorubrum salinarum
+  0.10	3	3	S	2949307	                    Halorubrum hochsteinianum
+  0.06	2	2	S	1526162	                    Halorubrum yunnanense
+  0.03	1	1	S	29284	                    Halorubrum trapanicum
+  0.03	1	1	S	261291	                    Halorubrum xinjiangense
+  0.03	1	1	S	337243	                    Halorubrum ezzemoulense
+  0.03	1	1	S	1526114	                    Halorubrum pallidum
+  0.99	31	2	G	43927	                  Halobaculum
+  0.51	16	16	S	2872158	                    Halobaculum rubrum
+  0.10	3	0	G1	2640896	                    unclassified Halobaculum
+  0.10	3	3	S	2904243	                      Halobaculum sp. CBA1158
+  0.06	2	2	S	3031916	                    Halobaculum limi
+  0.06	2	2	S	3031998	                    Halobaculum litoreum
+  0.03	1	1	S	1017351	                    Halobaculum magnesiiphilum
+  0.03	1	1	S	2175149	                    Halobaculum roseum
+  0.03	1	1	S	3031996	                    Halobaculum marinum
+  0.03	1	1	S	3032001	                    Halobaculum lipolyticum
+  0.03	1	1	S	3032281	                    Halobaculum halobium
+  0.03	1	1	S	3075122	                    Halobaculum rarum
+  0.90	28	3	G	2251	                  Haloferax
+  0.29	9	2	G1	2625095	                    unclassified Haloferax
+  0.10	3	3	S	1526048	                      Haloferax sp. Q22
+  0.06	2	2	S	3377110	                      Haloferax sp. S1W
+  0.03	1	1	S	3388425	                      Haloferax sp. YSMS24
+  0.03	1	1	S	3388564	                      Haloferax sp. YSSS75
+  0.22	7	7	S	35746	                    Haloferax gibbonsii
+  0.13	4	0	S	2252	                    Haloferax mediterranei
+  0.13	4	4	S1	523841	                      Haloferax mediterranei ATCC 33500
+  0.06	2	2	S	2246	                    Haloferax volcanii
+  0.06	2	2	S	35745	                    Haloferax denitrificans
+  0.03	1	1	S	302484	                    Haloferax larsenii
+  0.54	17	0	G	376170	                  Haloplanus
+  0.13	4	4	S	2949994	                    Haloplanus salilacus
+  0.13	4	4	S	2949995	                    Haloplanus pelagicus
+  0.10	3	3	S	1547898	                    Haloplanus rubicundus
+  0.06	2	2	S	660522	                    Haloplanus aerogenes
+  0.06	2	2	S	2949993	                    Haloplanus halophilus
+  0.03	1	1	S	767515	                    Haloplanus litoreus
+  0.03	1	1	S	869892	                    Haloplanus ruber
+  0.32	10	0	G	1073986	                  Halobellus
+  0.13	4	4	S	699433	                    Halobellus limi
+  0.13	4	4	S	3075123	                    Halobellus marinus
+  0.03	1	1	S	1126236	                    Halobellus inordinatus
+  0.03	1	0	G1	2638438	                    unclassified Halobellus
+  0.03	1	1	S	2282130	                      Halobellus sp. Atlit-31R
+  0.32	10	0	G	1644057	                  Salinigranum
+  0.29	9	9	S	1515595	                    Salinigranum marinum
+  0.03	1	1	S	755307	                    Salinigranum rubrum
+  0.16	5	0	G	293431	                  Haloquadratum
+  0.16	5	0	S	293091	                    Haloquadratum walsbyi
+  0.13	4	4	S1	768065	                      Haloquadratum walsbyi C23
+  0.03	1	1	S1	362976	                      Haloquadratum walsbyi DSM 16790
+  0.16	5	0	G	3163375	                  Halorarum
+  0.10	3	3	S	2743089	                    Halorarum salinum
+  0.03	1	1	S	2743090	                    Halorarum halophilum
+  0.03	1	0	G1	3163376	                    unclassified Halorarum
+  0.03	1	1	S	3734309	                      Halorarum sp. SLYT50
+  0.13	4	0	G	2033608	                  Halobium
+  0.13	4	4	S	1364940	                    Halobium salinum
+  0.10	3	0	G	3415185	                  Salinirarus
+  0.10	3	3	S	3068310	                    Salinirarus marinus
+  0.10	3	1	G	2678343	                  Halalkaliarchaeum
+  0.06	2	0	G1	2678344	                    unclassified Halalkaliarchaeum
+  0.06	2	2	S	2866381	                      Halalkaliarchaeum sp. AArc-CO
+  0.10	3	0	G	1450140	                  Halohasta
+  0.10	3	3	S	1073996	                    Halohasta litchfieldiae
+  0.06	2	0	G	1820337	                  Haloparvum
+  0.06	2	2	S	1042953	                    Haloparvum alkalitolerans
+  0.06	2	0	G	1911573	                  Haloprofundus
+  0.06	2	2	S	2876190	                    Haloprofundus salilacus
+  0.06	2	0	G	1008195	                  Halopelagius
+  0.06	2	2	S	1198324	                    Halopelagius fulvigenes
+  0.06	2	0	G	695982	                  Halogranum
+  0.06	2	2	S	1089732	                    Halogranum roseipondis
+  0.06	2	0	G	60846	                  Halogeometricum
+  0.06	2	2	S	60847	                    Halogeometricum borinquense
+  0.03	1	0	G	1209988	                  Halopenitus
+  0.03	1	1	S	1048396	                    Halopenitus persicus
+  0.03	1	0	G	1075397	                  Halolamina
+  0.03	1	0	G1	2634974	                    unclassified Halolamina
+  0.03	1	1	S	1853690	                      Halolamina sp. CBA1230
+  4.39	137	2	F	1644061	                Natrialbaceae
+  1.03	32	1	G	88723	                  Natrinema
+  0.19	6	6	S	121872	                    Natrinema thermotolerans
+  0.19	6	6	S	2878535	                    Natrinema salinisoli
+  0.13	4	4	S	88724	                    Natrinema versiforme
+  0.13	4	0	G1	2622230	                    unclassified Natrinema
+  0.06	2	2	S	2871694	                      Natrinema sp. SYSU A 869
+  0.03	1	1	S	2878680	                      Natrinema sp. DC36
+  0.03	1	1	S	3384159	                      Natrinema sp. 74
+  0.10	3	3	S	2961571	                    Natrinema gelatinilyticum
+  0.06	2	0	S	69525	                    Natrinema pellirubrum
+  0.06	2	2	S1	797303	                      Natrinema pellirubrum DSM 15624
+  0.06	2	2	S	419186	                    Natrinema gari
+  0.06	2	2	S	2961598	                    Natrinema marinum
+  0.03	1	1	S	370324	                    Natrinema longum
+  0.03	1	1	S	1710539	                    Natrinema zhouii
+  0.83	26	0	G	2993618	                  Halosolutus
+  0.51	16	16	S	2931975	                    Halosolutus gelatinilyticus
+  0.32	10	10	S	1552990	                    Halosolutus halophilus
+  0.51	16	0	G	3076685	                  Natronosalvus
+  0.29	9	9	S	2961994	                    Natronosalvus amylolyticus
+  0.06	2	2	S	2953881	                    Natronosalvus vescus
+  0.06	2	0	G1	3076686	                    unclassified Natronosalvus
+  0.06	2	2	S	3735981	                      Natronosalvus sp. KLKA75
+  0.03	1	1	S	2953746	                    Natronosalvus halobius
+  0.03	1	1	S	2953747	                    Natronosalvus caseinilyticus
+  0.03	1	1	S	2953753	                    Natronosalvus rutilus
+  0.29	9	0	G	121871	                  Haloterrigena
+  0.16	5	5	S	2675099	                    Haloterrigena salifodinae
+  0.13	4	0	S	62320	                    Haloterrigena turkmenica
+  0.13	4	4	S1	543526	                      Haloterrigena turkmenica DSM 5511
+  0.29	9	0	G	2765402	                  Natrarchaeobaculum
+  0.16	5	0	G1	2765406	                    unclassified Natrarchaeobaculum
+  0.16	5	5	S	3053904	                      Natrialbaceae archaeon AArc-T1-2
+  0.13	4	4	S	2044521	                    Natrarchaeobaculum sulfurireducens
+  0.26	8	0	G	2256	                  Natronobacterium
+  0.22	7	0	S	44930	                    Natronobacterium gregoryi
+  0.22	7	7	S1	797304	                      Natronobacterium gregoryi SP2
+  0.03	1	0	S	229731	                    Natronobacterium lacisalsi
+  0.03	1	1	S1	358396	                      Natronobacterium lacisalsi AJ5
+  0.22	7	1	G	134813	                  Natronorubrum
+  0.06	2	2	S	348826	                    Natronorubrum aibiense
+  0.06	2	2	S	3447018	                    Natronorubrum halobium
+  0.03	1	1	S	61858	                    Natronorubrum bangense
+  0.03	1	1	S	588898	                    Natronorubrum daqingense
+  0.22	7	1	G	332951	                  Halovivax
+  0.10	3	3	S	1453760	                    Halovivax limisalsi
+  0.03	1	0	S	387341	                    Halovivax ruber
+  0.03	1	1	S1	797302	                      Halovivax ruber XH-70
+  0.03	1	1	S	1487865	                    Halovivax cerinus
+  0.03	1	1	S	2961597	                    Halovivax gelatinilyticus
+  0.13	4	0	G	29287	                  Natronococcus
+  0.10	3	3	S	3068275	                    Natronococcus wangiae
+  0.03	1	0	S	29288	                    Natronococcus occultus
+  0.03	1	1	S1	694430	                      Natronococcus occultus SP4
+  0.10	3	0	G	1699375	                  Natribaculum
+  0.10	3	3	S	1586232	                    Natribaculum luteum
+  0.10	3	0	G	3065676	                  Salinilacihabitans
+  0.10	3	3	S	2961596	                    Salinilacihabitans rarus
+  0.10	3	0	G	63742	                  Natrialba
+  0.06	2	0	S	13769	                    Natrialba magadii
+  0.06	2	2	S1	547559	                      Natrialba magadii ATCC 43099
+  0.03	1	1	S	129789	                    Natrialba aegyptia
+  0.06	2	0	G	353799	                  Halostagnicola
+  0.06	2	2	S	691825	                    Halostagnicola alkaliphila
+  0.06	2	0	G	3065677	                  Natrononativus
+  0.06	2	2	S	2963434	                    Natrononativus amylolyticus
+  0.06	2	0	G	3065678	                  Natronobeatus
+  0.06	2	2	S	2963433	                    Natronobeatus ordinarius
+  0.03	1	0	G	3125902	                  Halomontanus
+  0.03	1	1	S	3034020	                    Halomontanus rarus
+  0.03	1	0	G	3383206	                  Halovalidus
+  0.03	1	1	S	3075124	                    Halovalidus salilacus
+  3.04	95	2	F	1963268	                Haloarculaceae
+  1.12	35	4	G	2237	                  Haloarcula
+  0.26	8	0	G1	2624677	                    unclassified Haloarcula
+  0.16	5	5	S	3409688	                      Haloarcula sp. NS06
+  0.06	2	2	S	2716717	                      Haloarcula sp. JP-L23
+  0.03	1	1	S	3470773	                      Haloarcula sp. MBLA0138
+  0.13	4	4	S	1429914	                    Haloarcula salina
+  0.10	3	2	S	2238	                    Haloarcula marismortui
+  0.03	1	1	S1	272569	                      Haloarcula marismortui ATCC 43049
+  0.10	3	3	S	3032579	                    Haloarcula litorea
+  0.06	2	2	S	29282	                    Haloarcula japonica
+  0.06	2	2	S	3033387	                    Haloarcula rara
+  0.06	2	2	S	3033388	                    Haloarcula halobia
+  0.06	2	2	S	3033389	                    Haloarcula pelagica
+  0.06	2	2	S	3033392	                    Haloarcula regularis
+  0.03	1	1	S	51589	                    Haloarcula hispanica
+  0.03	1	1	S	3032584	                    Haloarcula halophila
+  0.03	1	1	S	3033390	                    Haloarcula ordinaria
+  0.54	17	2	G	171163	                  Halosimplex
+  0.22	7	7	S	869886	                    Halosimplex pelagicum
+  0.13	4	4	S	3026162	                    Halosimplex aquaticum
+  0.06	2	2	S	869889	                    Halosimplex rubrum
+  0.03	1	1	S	1198301	                    Halosimplex litoreum
+  0.03	1	1	S	3396619	                    Halosimplex rarum
+  0.35	11	0	G	1073987	                  Halorientalis
+  0.16	5	0	G1	2648975	                    unclassified Halorientalis
+  0.16	5	5	S	1932360	                      Halorientalis sp. IM1011
+  0.06	2	2	S	2479928	                    Halorientalis pallida
+  0.06	2	2	S	2931976	                    Halorientalis marina
+  0.06	2	2	S	2931977	                    Halorientalis litorea
+  0.32	10	4	G	203135	                  Halomicrobium
+  0.10	3	3	S	1586233	                    Halomicrobium urmianum
+  0.06	2	0	G1	2610901	                    unclassified Halomicrobium
+  0.03	1	1	S	2610902	                      Halomicrobium sp. LC1Hm
+  0.03	1	1	S	3242663	                      Halomicrobium sp. HM KBTZ05
+  0.03	1	1	S	2878391	                    Halomicrobium salinisoli
+  0.26	8	0	G	1542963	                  Halapricum
+  0.19	6	6	S	2841257	                    Halapricum desulfuricans
+  0.06	2	2	S	1457250	                    Halapricum salinum
+  0.19	6	0	G	146825	                  Halorhabdus
+  0.10	3	0	S	146826	                    Halorhabdus utahensis
+  0.10	3	3	S1	519442	                      Halorhabdus utahensis DSM 12940
+  0.06	2	1	G1	2621901	                    unclassified Halorhabdus
+  0.03	1	1	S	1380432	                      Halorhabdus sp. CBA1104
+  0.03	1	0	S	430914	                    Halorhabdus tiamatea
+  0.03	1	1	S1	1033806	                      Halorhabdus tiamatea SARL4B
+  0.10	3	0	G	2732368	                  Salinibaculum
+  0.06	2	2	S	3131993	                    Salinibaculum marinum
+  0.03	1	1	S	3058903	                    Salinibaculum rarum
+  0.06	2	0	G	1377992	                  Halovenus
+  0.03	1	1	S	869890	                    Halovenus rubra
+  0.03	1	1	S	1510225	                    Halovenus salina
+  0.03	1	0	G	2907507	                  Halococcoides
+  0.03	1	1	S	1679096	                    Halococcoides cellulosivorans
+  1.67	52	3	F	3402413	                Natronomonadaceae
+  0.38	12	0	G	2907493	                  Halocatena
+  0.19	6	6	S	2814576	                    Halocatena halophila
+  0.13	4	4	S	2934937	                    Halocatena marina
+  0.06	2	2	S	2934340	                    Halocatena salina
+  0.35	11	0	G	63743	                  Natronomonas
+  0.10	3	3	S	2961939	                    Natronomonas marina
+  0.06	2	2	S	1046043	                    Natronomonas gomsonensis
+  0.06	2	2	S	1710540	                    Natronomonas salina
+  0.06	2	2	S	2747817	                    Natronomonas halophila
+  0.03	1	0	S	2257	                    Natronomonas pharaonis
+  0.03	1	1	S1	348780	                      Natronomonas pharaonis DSM 2160
+  0.03	1	0	S	416273	                    Natronomonas moolapensis
+  0.03	1	1	S1	268739	                      Natronomonas moolapensis 8.8.11
+  0.26	8	0	G	2806252	                  Haloglomus
+  0.10	3	3	S	2962672	                    Haloglomus halophilum
+  0.10	3	3	S	3034026	                    Haloglomus litoreum
+  0.06	2	2	S	2962673	                    Haloglomus salinum
+  0.22	7	0	G	871740	                  Halomarina
+  0.10	3	3	S	2961595	                    Halomarina litorea
+  0.06	2	2	S	2961599	                    Halomarina pelagica
+  0.06	2	2	S	3033386	                    Halomarina halobia
+  0.19	6	0	G	2162630	                  Salinirubellus
+  0.13	4	4	S	1364945	                    Salinirubellus salinus
+  0.06	2	2	S	3131999	                    Salinirubellus litoreus
+  0.13	4	0	G	2841540	                  Halosegnis
+  0.13	4	4	S	3034023	                    Halosegnis marinus
+  0.03	1	0	G	3056835	                  Halorarius
+  0.03	1	1	S	2962671	                    Halorarius halobius
+  1.25	39	0	F	3064797	                Haladaptataceae
+  0.64	20	1	G	1070314	                  Halorussus
+  0.19	6	6	S	3034024	                    Halorussus lipolyticus
+  0.13	4	4	S	2953749	                    Halorussus vallis
+  0.06	2	2	S	2650975	                    Halorussus halophilus
+  0.06	2	2	S	2937524	                    Halorussus gelatinilyticus
+  0.06	2	2	S	2953748	                    Halorussus aquaticus
+  0.06	2	2	S	3034025	                    Halorussus caseinilyticus
+  0.03	1	1	S	2505977	                    Halorussus pelagicus
+  0.54	17	0	G	367188	                  Haladaptatus
+  0.16	5	5	S	2884875	                    Haladaptatus halobius
+  0.13	4	0	G1	2622732	                    unclassified Haladaptatus
+  0.10	3	3	S	3121295	                      Haladaptatus sp. SPP-AMP-3
+  0.03	1	1	S	3120516	                      Haladaptatus sp. DJG-WS-42
+  0.10	3	3	S	2884876	                    Haladaptatus salinisoli
+  0.10	3	3	S	2993314	                    Haladaptatus caseinilyticus
+  0.06	2	2	S	1008152	                    Haladaptatus pallidirubidus
+  0.06	2	0	G	2614447	                  Halomicrococcus
+  0.06	2	2	S	1702103	                    Halomicrococcus gelatinilyticus
+  0.77	24	0	F	2236	                Halobacteriaceae
+  0.42	13	2	G	2239	                  Halobacterium
+  0.10	3	3	S	2902623	                    Halobacterium wangiae
+  0.06	2	2	S	223182	                    Halobacterium noricense
+  0.06	2	2	S	2039234	                    Halobacterium litoreum
+  0.06	2	2	S	2902624	                    Halobacterium zhouii
+  0.03	1	0	S	2242	                    Halobacterium salinarum
+  0.03	1	0	S1	2886895	                      Halobacterium salinarum NRC-34001
+  0.03	1	1	S2	64091	                        Halobacterium salinarum NRC-1
+  0.03	1	1	S	1341552	                    Halobacterium rubrum
+  0.16	5	0	G	1656823	                  Halanaeroarchaeum
+  0.13	4	0	G1	2625373	                    unclassified Halanaeroarchaeum
+  0.13	4	4	S	2866382	                      Halanaeroarchaeum sp. HSR-CO
+  0.03	1	1	S	1604004	                    Halanaeroarchaeum sulfurireducens
+  0.13	4	1	G	1075398	                  Salarchaeum
+  0.06	2	0	G1	2648404	                    unclassified Salarchaeum
+  0.06	2	2	S	2599399	                      Salarchaeum sp. JOR-1
+  0.03	1	1	S	555573	                    Salarchaeum japonicum
+  0.06	2	0	G	3116496	                  Halospeciosus
+  0.06	2	2	S	3032283	                    Halospeciosus flavus
+  0.42	13	0	F	1963270	                Halococcaceae
+  0.42	13	2	G	2249	                  Halococcus
+  0.10	3	0	S	2250	                    Halococcus morrhuae
+  0.10	3	3	S1	931277	                      Halococcus morrhuae DSM 1307
+  0.10	3	3	S	179637	                    Halococcus dombrowskii
+  0.06	2	2	S	62319	                    Halococcus saccharolyticus
+  0.06	2	2	S	224402	                    Halococcus qingdaonensis
+  0.03	1	1	S	36738	                    Halococcus salifodinae
+  0.42	13	0	F	3386556	                Halalkalicoccaceae
+  0.32	10	0	G	332246	                  Halalkalicoccus
+  0.26	8	8	S	175632	                    Halalkalicoccus tibetensis
+  0.03	1	0	S	413810	                    Halalkalicoccus jeotgali
+  0.03	1	1	S1	795797	                      Halalkalicoccus jeotgali B3
+  0.03	1	1	S	3117459	                    Halalkalicoccus salilacus
+  0.10	3	0	G	3386557	                  Natronorarus
+  0.10	3	3	S	3117733	                    Natronorarus salvus
+  0.29	9	0	F	2976354	                Natronoarchaeaceae
+  0.29	9	0	G	1269201	                  Salinarchaeum
+  0.22	7	0	G1	2621923	                    unclassified Salinarchaeum
+  0.13	4	4	S	2862870	                      Salinarchaeum sp. IM2453
+  0.10	3	3	S	1333523	                      Salinarchaeum sp. Harcht-Bsk1
+  0.06	2	2	S	1395169	                    Salinarchaeum chitinilyticum
+  0.22	7	0	F	3064798	                Halorubellaceae
+  0.13	4	0	G	1269031	                  Haloarchaeobius
+  0.06	2	2	S	1198296	                    Haloarchaeobius amylolyticus
+  0.06	2	2	S	3446116	                    Haloarchaeobius ordinarius
+  0.10	3	0	G	1269048	                  Halorubellus
+  0.10	3	3	S	755308	                    Halorubellus litoreus
+  8.56	267	2	C	224756	            Methanomicrobia
+  6.19	193	0	O	94695	              Methanosarcinales
+  6.19	193	5	F	2206	                Methanosarcinaceae
+  3.59	112	8	G	2207	                  Methanosarcina
+  0.61	19	2	G1	2644672	                    unclassified Methanosarcina
+  0.42	13	13	S	2213	                      Methanosarcina sp.
+  0.06	2	2	S	1434100	                      Methanosarcina sp. MTP4
+  0.03	1	1	S	1434099	                      Methanosarcina sp. Kolksee
+  0.03	1	1	S	1434103	                      Methanosarcina sp. WWM596
+  0.38	12	12	S	1715806	                    Methanosarcina flavescens
+  0.35	11	1	S	2208	                    Methanosarcina barkeri
+  0.16	5	5	S1	1434107	                      Methanosarcina barkeri 3
+  0.10	3	3	S1	1434109	                      Methanosarcina barkeri str. Wiesmoor
+  0.03	1	1	S1	796385	                      Methanosarcina barkeri CM1
+  0.03	1	1	S1	1434106	                      Methanosarcina barkeri 227
+  0.35	11	9	S	2209	                    Methanosarcina mazei
+  0.03	1	1	S1	1236903	                      Methanosarcina mazei Tuc01
+  0.03	1	1	S1	1434115	                      Methanosarcina mazei SarPi
+  0.29	9	0	S	2214	                    Methanosarcina acetivorans
+  0.29	9	9	S1	188937	                      Methanosarcina acetivorans C2A
+  0.26	8	0	S	170861	                    Methanosarcina lacustris
+  0.26	8	8	S1	1434111	                      Methanosarcina lacustris Z-7289
+  0.19	6	6	S	3439062	                    Methanosarcina mangrovi
+  0.16	5	2	S	38027	                    Methanosarcina siciliae
+  0.03	1	1	S1	1434118	                      Methanosarcina siciliae C2J
+  0.03	1	1	S1	1434119	                      Methanosarcina siciliae HI350
+  0.03	1	1	S1	1434120	                      Methanosarcina siciliae T4/M
+  0.16	5	0	S	418008	                    Methanosarcina horonobensis
+  0.16	5	5	S1	1434110	                      Methanosarcina horonobensis HB-1 = JCM 15518
+  0.16	5	5	S	3078083	                    Methanosarcina hadiensis
+  0.13	4	4	S	109046	                    Methanosarcina baltica
+  0.13	4	4	S	3439063	                    Methanosarcina sediminis
+  0.10	3	3	S	418010	                    Methanosarcina subterranea
+  0.06	2	0	S	2215	                    Methanosarcina vacuolata
+  0.06	2	2	S1	1434123	                      Methanosarcina vacuolata Z-761
+  0.90	28	0	G	2220	                  Methanolobus
+  0.64	20	7	G1	2629569	                    unclassified Methanolobus
+  0.10	3	3	S	3125783	                      Methanolobus sp. ZRKC2
+  0.10	3	3	S	3136295	                      Methanolobus sp. ZRKC5
+  0.06	2	2	S	3125784	                      Methanolobus sp. WCC4
+  0.06	2	2	S	3125785	                      Methanolobus sp. WCC5
+  0.06	2	2	S	3125786	                      Methanolobus sp. ZRKC3
+  0.03	1	1	S	3125787	                      Methanolobus sp. ZRKC4
+  0.19	6	6	S	3072978	                    Methanolobus sediminis
+  0.03	1	1	S	536044	                    Methanolobus zinderi
+  0.03	1	1	S	3072977	                    Methanolobus mangrovi
+  0.58	18	0	G	2225	                  Methanococcoides
+  0.29	9	0	S	29291	                    Methanococcoides burtonii
+  0.29	9	9	S1	259564	                      Methanococcoides burtonii DSM 6242
+  0.16	5	2	S	2226	                    Methanococcoides methylutens
+  0.10	3	3	S1	1434104	                      Methanococcoides methylutens MM1
+  0.10	3	3	S	2822137	                    Methanococcoides orientis
+  0.03	1	1	S	3439061	                    Methanococcoides mangrovi
+  0.26	8	1	G	101191	                  Methanomethylovorans
+  0.13	4	0	S	101192	                    Methanomethylovorans hollandica
+  0.13	4	4	S1	867904	                      Methanomethylovorans hollandica DSM 15978
+  0.06	2	0	G1	2685044	                    unclassified Methanomethylovorans
+  0.06	2	2	S	2758717	                      Methanomethylovorans sp.
+  0.03	1	0	G1	183758	                    environmental samples
+  0.03	1	1	S	183759	                      uncultured Methanomethylovorans sp.
+  0.22	7	0	G	2321	                  Methanohalobium
+  0.22	7	0	S	2322	                    Methanohalobium evestigatum
+  0.22	7	7	S1	644295	                      Methanohalobium evestigatum Z-7303
+  0.22	7	0	G	3136068	                  Methanolapillus
+  0.13	4	4	S	3028298	                    Methanolapillus ohkumae
+  0.10	3	3	S	3028296	                    Methanolapillus millepedarum
+  0.13	4	0	G	2175	                  Methanohalophilus
+  0.10	3	3	S	2177	                    Methanohalophilus halophilus
+  0.03	1	0	S	2176	                    Methanohalophilus mahii
+  0.03	1	1	S1	547558	                      Methanohalophilus mahii DSM 5219
+  0.10	3	0	G	91559	                  Methanimicrococcus
+  0.10	3	3	S	3028294	                    Methanimicrococcus stummii
+  0.03	1	0	G	196136	                  Methanosalsum
+  0.03	1	0	S	39669	                    Methanosalsum zhilinae
+  0.03	1	1	S1	679901	                      Methanosalsum zhilinae DSM 4017
+  1.19	37	0	O	2191	              Methanomicrobiales
+  0.58	18	0	F	2194	                Methanomicrobiaceae
+  0.16	5	0	G	2195	                  Methanogenium
+  0.13	4	0	G1	2638694	                    unclassified Methanogenium
+  0.13	4	4	S	1789226	                      Methanogenium sp. S4BF
+  0.03	1	1	S	2199	                    Methanogenium organophilum
+  0.13	4	0	G	230355	                  Methanolacinia
+  0.13	4	3	S	54120	                    Methanolacinia petrolearia
+  0.03	1	1	S1	679926	                      Methanolacinia petrolearia DSM 11571
+  0.10	3	0	G	45989	                  Methanoculleus
+  0.06	2	2	S	394967	                    Methanoculleus receptaculi
+  0.03	1	1	S	83986	                    Methanoculleus bourgensis
+  0.06	2	0	G	2204	                  Methanomicrobium
+  0.06	2	2	S	487686	                    Methanomicrobium antiquum
+  0.06	2	0	G	2314	                  Methanoplanus
+  0.03	1	0	S	2315	                    Methanoplanus limicola
+  0.03	1	1	S1	937775	                      Methanoplanus limicola DSM 2279
+  0.03	1	1	S	33865	                    Methanoplanus endosymbiosus
+  0.06	2	0	G	81416	                  Methanofollis
+  0.06	2	2	S	126734	                    Methanofollis aquaemaris
+  0.32	10	0	F	196137	                Methanospirillaceae
+  0.32	10	0	G	2202	                  Methanospirillum
+  0.13	4	4	S	2834276	                    Methanospirillum purgamenti
+  0.06	2	0	S	2203	                    Methanospirillum hungatei
+  0.06	2	2	S1	323259	                      Methanospirillum hungatei JF-1
+  0.06	2	2	S	668570	                    Methanospirillum lacunae
+  0.06	2	2	S	1277351	                    Methanospirillum stamsii
+  0.13	4	0	F	88404	                Methanocorpusculaceae
+  0.13	4	0	G	2192	                  Methanocorpusculum
+  0.13	4	0	S	83984	                    Methanocorpusculum labreanum
+  0.13	4	4	S1	410358	                      Methanocorpusculum labreanum Z
+  0.13	4	0	F	1198451	                Methanoregulaceae
+  0.10	3	0	G	395331	                  Methanoregula
+  0.06	2	0	S	882104	                    Methanoregula formicica
+  0.06	2	2	S1	593750	                      Methanoregula formicica SMSP
+  0.03	1	0	S	358766	                    Methanoregula boonei
+  0.03	1	1	S1	456442	                      Methanoregula boonei 6A8
+  0.03	1	0	G	475087	                  Methanosphaerula
+  0.03	1	1	S	3350244	                    Methanosphaerula subterraneus
+  0.03	1	0	F	1460864	                Methanocalculaceae
+  0.03	1	1	G	71151	                  Methanocalculus
+  0.93	29	0	O	570264	              Methanocellales
+  0.93	29	0	F	570265	                Methanocellaceae
+  0.93	29	1	G	570266	                  Methanocella
+  0.80	25	0	G1	2639165	                    unclassified Methanocella
+  0.80	25	25	S	3412035	                      Methanocella sp. MCL-LM
+  0.10	3	0	S	1175444	                    Methanocella conradii
+  0.10	3	3	S1	1041930	                      Methanocella conradii HZ254
+  0.19	6	0	O	2905377	              Methanotrichales
+  0.19	6	0	F	143067	                Methanotrichaceae
+  0.19	6	1	G	2222	                  Methanothrix
+  0.10	3	0	G1	2620051	                    unclassified Methanothrix
+  0.10	3	3	S	90426	                      Methanothrix sp.
+  0.03	1	0	S	2224	                    Methanothrix thermoacetophila
+  0.03	1	1	S1	349307	                      Methanothrix thermoacetophila PT
+  0.03	1	0	S	301375	                    Methanothrix harundinacea
+  0.03	1	1	S1	1110509	                      Methanothrix harundinacea 6Ac
+  0.03	1	0	C	1051663	            Candidatus Nanohaloarchaea
+  0.03	1	0	G	1051666	              Candidatus Nanosalina
+  0.03	1	0	G1	2619730	                unclassified Candidatus Nanosalina
+  0.03	1	1	S	3388566	                  Candidatus Nanosalina sp. VS9-1
+  5.22	163	1	P1	2283794	          Methanomada group
+  3.91	122	0	C	183925	            Methanobacteria
+  3.91	122	0	O	2158	              Methanobacteriales
+  3.85	120	1	F	2159	                Methanobacteriaceae
+  1.79	56	6	G	2160	                  Methanobacterium
+  0.26	8	0	G1	2627676	                    unclassified Methanobacterium
+  0.16	5	5	S	2025351	                      Methanobacterium sp. BAmetb5
+  0.10	3	3	S	3412034	                      Methanobacterium sp. MBAC-LM
+  0.22	7	7	S	118062	                    Methanobacterium congolense
+  0.16	5	5	S	1036678	                    Methanobacterium movilense
+  0.16	5	5	S	3240853	                    Methanobacterium nebraskense
+  0.13	4	4	S	710190	                    Methanobacterium petrolearium
+  0.13	4	4	S	710191	                    Methanobacterium ferruginis
+  0.13	4	4	S	868131	                    Methanobacterium paludis
+  0.10	3	3	S	2162	                    Methanobacterium formicicum
+  0.10	3	3	S	483896	                    Methanobacterium kanagiense
+  0.10	3	3	S	2731220	                    Methanobacterium alkalithermotolerans
+  0.03	1	1	S	59277	                    Methanobacterium subterraneum
+  0.03	1	1	S	490098	                    Methanobacterium flexile
+  0.03	1	1	S	877455	                    Methanobacterium lacus
+  0.03	1	1	S	2584467	                    Methanobacterium aridiramus
+  1.38	43	4	G	2172	                  Methanobrevibacter
+  0.42	13	0	G1	2638681	                    unclassified Methanobrevibacter
+  0.19	6	6	S	3242727	                      Methanobrevibacter sp. DSM 116169
+  0.13	4	4	S	224719	                      Methanobrevibacter sp. AbM4
+  0.10	3	3	S	1609968	                      Methanobrevibacter sp. YE315
+  0.29	9	0	S	83816	                    Methanobrevibacter ruminantium
+  0.29	9	9	S1	634498	                      Methanobrevibacter ruminantium M1
+  0.26	8	8	S	230361	                    Methanobrevibacter millerae
+  0.13	4	3	S	2173	                    Methanobrevibacter smithii
+  0.03	1	1	S1	420247	                      Methanobrevibacter smithii ATCC 35061
+  0.10	3	3	S	294671	                    Methanobrevibacter olleyae
+  0.03	1	1	S	120963	                    Methanobrevibacter acididurans
+  0.03	1	1	S	2911853	                    Methanobrevibacter intestini
+  0.48	15	0	G	2316	                  Methanosphaera
+  0.35	11	0	G1	2643926	                    unclassified Methanosphaera
+  0.19	6	6	S	1789762	                      Methanosphaera sp. BMS
+  0.16	5	5	S	1452353	                      Methanosphaera sp. ISO3-F5
+  0.13	4	4	S	2317	                    Methanosphaera stadtmanae
+  0.16	5	2	G	145260	                  Methanothermobacter
+  0.06	2	1	G1	2631116	                    unclassified Methanothermobacter
+  0.03	1	1	S	1884223	                      Methanothermobacter sp.
+  0.03	1	1	S	145262	                    Methanothermobacter thermautotrophicus
+  0.06	2	0	F	2178	                Methanothermaceae
+  0.06	2	0	G	2179	                  Methanothermus
+  0.06	2	2	S	2181	                    Methanothermus sociabilis
+  1.28	40	0	C	183939	            Methanococci
+  1.28	40	0	O	2182	              Methanococcales
+  0.77	24	0	F	196117	                Methanocaldococcaceae
+  0.61	19	0	G	196118	                  Methanocaldococcus
+  0.22	7	0	S	73913	                    Methanocaldococcus vulcanius
+  0.22	7	7	S1	579137	                      Methanocaldococcus vulcanius M7
+  0.13	4	4	S	213231	                    Methanocaldococcus indicus
+  0.10	3	0	S	83171	                    Methanocaldococcus fervens
+  0.10	3	3	S1	573064	                      Methanocaldococcus fervens AG86
+  0.06	2	0	S	2190	                    Methanocaldococcus jannaschii
+  0.06	2	2	S1	243232	                      Methanocaldococcus jannaschii DSM 2661
+  0.03	1	0	S	67760	                    Methanocaldococcus infernus
+  0.03	1	1	S1	573063	                      Methanocaldococcus infernus ME
+  0.03	1	1	S	1301915	                    Methanocaldococcus bathoardescens
+  0.03	1	1	S	2546128	                    Methanocaldococcus lauensis
+  0.16	5	0	G	196119	                  Methanotorris
+  0.16	5	0	S	2189	                    Methanotorris igneus
+  0.16	5	5	S1	880724	                      Methanotorris igneus Kol 5
+  0.48	15	0	F	2183	                Methanococcaceae
+  0.32	10	0	G	2184	                  Methanococcus
+  0.22	7	0	S	39152	                    Methanococcus maripaludis
+  0.19	6	6	S1	402880	                      Methanococcus maripaludis C5
+  0.03	1	1	S1	637914	                      Methanococcus maripaludis KA1
+  0.10	3	2	S	42879	                    Methanococcus aeolicus
+  0.03	1	1	S1	419665	                      Methanococcus aeolicus Nankai-3
+  0.16	5	0	G	155862	                  Methanothermococcus
+  0.16	5	0	S	155863	                    Methanothermococcus okinawensis
+  0.16	5	5	S1	647113	                      Methanothermococcus okinawensis IH1
+  0.03	1	0	O1	114584	                Methanococcales incertae sedis
+  0.03	1	0	G	2607661	                  Methanofervidicoccus
+  0.03	1	0	G1	2624956	                    unclassified Methanofervidicoccus
+  0.03	1	1	S	2607662	                      Methanofervidicoccus sp. A16
+  2.34	73	0	C	183968	          Thermococci
+  2.34	73	0	O	2258	            Thermococcales
+  2.34	73	0	F	2259	              Thermococcaceae
+  1.96	61	8	G	2263	                Thermococcus
+  0.29	9	0	G1	2627626	                  unclassified Thermococcus
+  0.13	4	4	S	1674923	                    Thermococcus sp. 2319x1
+  0.10	3	3	S	3111325	                    Thermococcus sp. SY098
+  0.06	2	2	S	1042877	                    Thermococcus sp. 4557
+  0.16	5	5	S	53952	                  Thermococcus peptonophilus
+  0.13	4	3	S	55802	                  Thermococcus barophilus
+  0.03	1	1	S1	391623	                    Thermococcus barophilus MP
+  0.10	3	3	S	2969672	                  Thermococcus thermotolerans
+  0.10	3	3	S	195522	                  Thermococcus nautili
+  0.10	3	3	S	2586643	                  Thermococcus indicus
+  0.10	3	3	S	46540	                  Thermococcus fumicolans
+  0.06	2	2	S	2866384	                  Thermococcus argininiproducens
+  0.06	2	2	S	71998	                  Thermococcus pacificus
+  0.06	2	2	S	2016373	                  Thermococcus camini
+  0.06	2	2	S	2016361	                  Thermococcus henrietii
+  0.06	2	0	S	110164	                  Thermococcus guaymasensis
+  0.06	2	2	S1	1432656	                    Thermococcus guaymasensis DSM 11113
+  0.03	1	1	S	2598455	                  Thermococcus aciditolerans
+  0.03	1	1	S	1712654	                  Thermococcus piezophilus
+  0.03	1	0	S	187878	                  Thermococcus gammatolerans
+  0.03	1	1	S1	593117	                    Thermococcus gammatolerans EJ3
+  0.03	1	1	S	187880	                  Thermococcus radiotolerans
+  0.03	1	0	S	2264	                  Thermococcus celer
+  0.03	1	1	S1	1293037	                    Thermococcus celer Vu 13 = JCM 8558
+  0.03	1	1	S	163003	                  Thermococcus cleftensis
+  0.03	1	1	S	49899	                  Thermococcus profundus
+  0.03	1	1	S	54077	                  Thermococcus barossii
+  0.03	1	1	S	54262	                  Thermococcus chitonophagus
+  0.03	1	1	S	71997	                  Thermococcus gorgonarius
+  0.03	1	1	S	72803	                  Thermococcus siculi
+  0.03	1	1	S	84597	                  Thermococcus aegaeus
+  0.03	1	1	S	90909	                  Thermococcus waiotapuensis
+  0.35	11	0	G	2260	                Pyrococcus
+  0.10	3	0	S	1008460	                  Pyrococcus yayanosii
+  0.10	3	3	S1	529709	                    Pyrococcus yayanosii CH1
+  0.10	3	3	S	1609559	                  Pyrococcus kukulkanii
+  0.10	3	0	G1	2629106	                  unclassified Pyrococcus
+  0.06	2	2	S	342949	                    Pyrococcus sp. NA2
+  0.03	1	1	S	1183377	                    Pyrococcus sp. ST04
+  0.06	2	0	S	29292	                  Pyrococcus abyssi
+  0.06	2	2	S1	272844	                    Pyrococcus abyssi GE5
+  0.03	1	0	G	83867	                Palaeococcus
+  0.03	1	0	S	971279	                  Palaeococcus pacificus
+  0.03	1	1	S1	1343739	                    Palaeococcus pacificus DY20341
+  0.35	11	0	C	183980	          Archaeoglobi
+  0.35	11	0	O	2231	            Archaeoglobales
+  0.35	11	0	F	2232	              Archaeoglobaceae
+  0.22	7	0	G	2233	                Archaeoglobus
+  0.10	3	0	S	1316941	                  Archaeoglobus sulfaticallidus
+  0.10	3	3	S1	387631	                    Archaeoglobus sulfaticallidus PM70-1
+  0.06	2	2	S	2234	                  Archaeoglobus fulgidus
+  0.06	2	0	S	84156	                  Archaeoglobus profundus
+  0.06	2	2	S1	572546	                    Archaeoglobus profundus DSM 5631
+  0.06	2	0	G	190818	                Geoglobus
+  0.06	2	2	S	113653	                  Geoglobus ahangari
+  0.03	1	0	G	54260	                Ferroglobus
+  0.03	1	0	S	54261	                  Ferroglobus placidus
+  0.03	1	1	S1	589924	                    Ferroglobus placidus DSM 10642
+  0.03	1	0	G	3075683	                Candidatus Methanoglobus
+  0.03	1	1	S	3043371	                  Candidatus Methanoglobus nevadensis
+  0.03	1	0	C	171536	          Methanonatronarchaeia
+  0.03	1	0	O	2202723	            Methanonatronarchaeales
+  0.03	1	0	F	2202724	              Methanonatronarchaeaceae
+  0.03	1	0	G	2022711	                Methanonatronarchaeum
+  0.03	1	0	G1	2633079	                  unclassified Methanonatronarchaeum
+  0.03	1	1	S	2933293	                    Methanonatronarchaeum sp. AMET6-2
+  0.03	1	0	C	2545688	          Candidatus Methanoliparia
+  0.03	1	0	O	2545689	            Candidatus Methanoliparales
+  0.03	1	0	F	2545690	              Candidatus Methanoliparaceae
+  0.03	1	0	G	2545692	                Candidatus Methanoliparum
+  0.03	1	0	G1	2874847	                  unclassified Candidatus Methanoliparum
+  0.03	1	1	S	2874846	                    Candidatus Methanoliparum sp. LAM-1
+  0.96	30	0	P	2283796	        Thermoplasmatota
+  0.80	25	0	C	183967	          Thermoplasmata
+  0.74	23	1	O	2301	            Thermoplasmatales
+  0.29	9	0	F	46659	              Thermoplasmataceae
+  0.19	6	0	G	2302	                Thermoplasma
+  0.13	4	0	S	2303	                  Thermoplasma acidophilum
+  0.13	4	4	S1	273075	                    Thermoplasma acidophilum DSM 1728
+  0.06	2	0	S	50339	                  Thermoplasma volcanium
+  0.06	2	2	S1	273116	                    Thermoplasma volcanium GSS1
+  0.10	3	0	G	3373586	                Oxyplasma
+  0.10	3	3	S	3073602	                  Oxyplasma meridianum
+  0.22	7	0	F	90142	              Ferroplasmaceae
+  0.22	7	1	G	74968	                Ferroplasma
+  0.10	3	3	S	74969	                  Ferroplasma acidiphilum
+  0.06	2	0	S	97393	                  Ferroplasma acidarmanus
+  0.06	2	2	S1	333146	                    Ferroplasma acidarmanus Fer1
+  0.03	1	0	G1	2647981	                  unclassified Ferroplasma
+  0.03	1	1	S	2591003	                    Ferroplasma sp.
+  0.13	4	0	F	46630	              Picrophilaceae
+  0.13	4	0	G	46631	                Picrophilus
+  0.13	4	0	S	46632	                  Picrophilus oshimae
+  0.13	4	4	S1	1122961	                    Picrophilus oshimae DSM 9789
+  0.06	2	0	F	1747776	              Cuniculiplasmataceae
+  0.06	2	0	G	1747777	                Cuniculiplasma
+  0.06	2	2	S	1673428	                  Cuniculiplasma divulgatum
+  0.06	2	0	O	1235850	            Methanomassiliicoccales
+  0.06	2	0	F	1577788	              Methanomassiliicoccaceae
+  0.06	2	0	G	1080709	                Methanomassiliicoccus
+  0.06	2	2	S	1406512	                  Candidatus Methanomassiliicoccus intestinalis
+  0.16	5	0	P1	1803510	          DHVE2 group
+  0.16	5	1	G	379546	            Candidatus Aciduliprofundum
+  0.06	2	0	S	379547	              Candidatus Aciduliprofundum boonei
+  0.06	2	2	S1	439481	                Aciduliprofundum boonei T469
+  0.06	2	0	G1	2633939	              unclassified Candidatus Aciduliprofundum
+  0.06	2	2	S	3695394	                Candidatus Aciduliprofundum sp. HYA1
+  8.30	259	1	K	1783275	      Thermoproteati
+  5.80	181	1	P	28889	        Thermoproteota
+  5.77	180	0	C	183924	          Thermoprotei
+  4.10	128	0	O	2281	            Sulfolobales
+  4.10	128	10	F	118883	              Sulfolobaceae
+  1.15	36	0	G	12914	                Acidianus
+  0.42	13	13	S	41673	                  Acidianus brierleyi
+  0.35	11	11	S	282676	                  Acidianus manzaensis
+  0.16	5	0	S	312539	                  Acidianus sulfidivorans
+  0.16	5	5	S1	619593	                    Acidianus sulfidivorans JP7
+  0.10	3	3	S	2283	                  Acidianus ambivalens
+  0.06	2	0	S	563177	                  Acidianus hospitalis
+  0.06	2	2	S1	933801	                    Acidianus hospitalis W1
+  0.06	2	0	G1	2629519	                  unclassified Acidianus
+  0.06	2	2	S	2886040	                    Acidianus sp. HS-5
+  0.99	31	2	G	2100760	                Saccharolobus
+  0.26	8	8	S	2287	                  Saccharolobus solfataricus
+  0.26	8	8	S	1702097	                  Saccharolobus caldissimus
+  0.22	7	7	S	43080	                  Saccharolobus islandicus
+  0.13	4	0	G1	2648243	                  unclassified Saccharolobus
+  0.13	4	4	S	1891280	                    Saccharolobus sp. A20
+  0.06	2	2	S	2286	                  Saccharolobus shibatae
+  0.64	20	5	G	69655	                Sulfurisphaera
+  0.26	8	8	S	2049879	                  Sulfurisphaera javensis
+  0.19	6	6	S	69656	                  Sulfurisphaera ohwakuensis
+  0.03	1	0	S	111955	                  Sulfurisphaera tokodaii
+  0.03	1	1	S1	273063	                    Sulfurisphaera tokodaii str. 7
+  0.51	16	0	G	2284	                Sulfolobus
+  0.26	8	8	S	207809	                  Sulfolobus tengchongensis
+  0.16	5	0	G1	2641160	                  unclassified Sulfolobus
+  0.13	4	4	S	2512240	                    Sulfolobus sp. S-194
+  0.03	1	1	S	2663020	                    Sulfolobus sp. E11-6
+  0.10	3	3	S	2285	                  Sulfolobus acidocaldarius
+  0.29	9	1	G	41980	                Metallosphaera
+  0.10	3	3	S	2775498	                  Metallosphaera javensis (ex Sakai et al. 2022)
+  0.06	2	0	S	79601	                  Metallosphaera hakonensis
+  0.06	2	2	S1	1293036	                    Metallosphaera hakonensis JCM 8857 = DSM 7519
+  0.03	1	1	S	43687	                  Metallosphaera sedula
+  0.03	1	0	S	1006005	                  Metallosphaera cuprina
+  0.03	1	1	S1	1006006	                    Metallosphaera cuprina Ar-4
+  0.03	1	1	S	1532350	                  Metallosphaera tengchongensis
+  0.10	3	0	G	41674	                Stygiolobus
+  0.06	2	2	S	2824673	                  Stygiolobus caldivivus
+  0.03	1	1	S	41675	                  Stygiolobus azoricus
+  0.06	2	0	G	2017961	                Sulfodiicoccus
+  0.06	2	2	S	1670455	                  Sulfodiicoccus acidiphilus
+  0.03	1	0	G	2705406	                Sulfuracidifex
+  0.03	1	0	S	47303	                  Sulfuracidifex metallicus
+  0.03	1	1	S1	523847	                    Sulfuracidifex metallicus DSM 6482 = JCM 9184
+  0.51	16	0	O	114380	            Desulfurococcales
+  0.26	8	0	F	2272	              Desulfurococcaceae
+  0.06	2	1	G	2279	                Staphylothermus
+  0.03	1	0	S	84599	                  Staphylothermus hellenicus
+  0.03	1	1	S1	591019	                    Staphylothermus hellenicus DSM 12710
+  0.06	2	0	G	54253	                Thermosphaera
+  0.06	2	2	S	3402707	                  Thermosphaera chiliense
+  0.06	2	0	G	477695	                Thermogladius
+  0.06	2	0	G1	2647734	                  unclassified Thermogladius
+  0.03	1	1	S	3136289	                    Thermogladius sp. KZ2Tp1
+  0.03	1	1	S	3450718	                    Thermogladius sp. 4427co
+  0.03	1	0	G	2273	                Desulfurococcus
+  0.03	1	0	S	94694	                  Desulfurococcus amylolyticus
+  0.03	1	1	S1	768672	                    Desulfurococcus amylolyticus DSM 16532
+  0.03	1	0	G	54258	                Ignicoccus
+  0.03	1	0	S	160233	                  Ignicoccus hospitalis
+  0.03	1	1	S1	453591	                    Ignicoccus hospitalis KIN4/I
+  0.26	8	0	F	2307	              Pyrodictiaceae
+  0.13	4	0	G	3088728	                Pyrofollis
+  0.13	4	4	S	3060460	                  Pyrofollis japonicus
+  0.10	3	0	G	2308	                Pyrodictium
+  0.06	2	2	S	54256	                  Pyrodictium abyssi
+  0.03	1	1	S	35616	                  Pyrodictium brockii
+  0.03	1	0	G	54251	                Pyrolobus
+  0.03	1	0	S	54252	                  Pyrolobus fumarii
+  0.03	1	1	S1	694429	                    Pyrolobus fumarii 1A
+  0.45	14	0	O	2266	            Thermoproteales
+  0.45	14	0	F	2267	              Thermoproteaceae
+  0.19	6	0	G	164450	                Vulcanisaeta
+  0.10	3	0	G1	2631227	                  unclassified Vulcanisaeta
+  0.10	3	3	S	1295371	                    Vulcanisaeta sp. JCM 16159
+  0.06	2	0	S	985052	                  Vulcanisaeta moutnovskia
+  0.06	2	2	S1	985053	                    Vulcanisaeta moutnovskia 768-28
+  0.03	1	0	S	164452	                  Vulcanisaeta souniana
+  0.03	1	1	S1	1293586	                    Vulcanisaeta souniana JCM 11219
+  0.13	4	0	G	2276	                Pyrobaculum
+  0.06	2	2	S	1104324	                  Pyrobaculum ferrireducens
+  0.03	1	0	S	70771	                  Pyrobaculum neutrophilum
+  0.03	1	1	S1	444157	                    Pyrobaculum neutrophilum V24Sta
+  0.03	1	0	S	121277	                  Pyrobaculum arsenaticum
+  0.03	1	1	S1	340102	                    Pyrobaculum arsenaticum DSM 13514
+  0.10	3	0	G	76886	                Caldivirga
+  0.10	3	0	S	76887	                  Caldivirga maquilingensis
+  0.10	3	3	S1	397948	                    Caldivirga maquilingensis IC-167
+  0.03	1	0	G	2270	                Thermoproteus
+  0.03	1	0	S	184117	                  Thermoproteus uzoniensis
+  0.03	1	1	S1	999630	                    Thermoproteus uzoniensis 768-20
+  0.32	10	0	O	2856582	            Thermofilales
+  0.32	10	0	F	114378	              Thermofilaceae
+  0.19	6	0	G	2268	                Thermofilum
+  0.13	4	4	S	2269	                  Thermofilum pendens
+  0.06	2	1	S	1365176	                  Thermofilum adornatum
+  0.03	1	1	S1	697581	                    Thermofilum adornatum 1505
+  0.13	4	0	G	2856573	                Infirmifilum
+  0.06	2	2	S	1550241	                  Infirmifilum uzonense
+  0.03	1	1	S	2776706	                  Infirmifilum lucidum
+  0.03	1	0	G1	2856574	                  unclassified Infirmifilum
+  0.03	1	1	S	2926850	                    Infirmifilum sp. NZ
+  0.26	8	0	O	871006	            Acidilobales
+  0.26	8	0	F	871007	              Acidilobaceae
+  0.10	3	0	G	105850	                Acidilobus
+  0.10	3	3	S	105851	                  Acidilobus aceticus
+  0.06	2	0	G	56635	                Aeropyrum
+  0.03	1	0	S	56636	                  Aeropyrum pernix
+  0.03	1	1	S1	272557	                    Aeropyrum pernix K1
+  0.03	1	0	S	229980	                  Aeropyrum camini
+  0.03	1	1	S1	1198449	                    Aeropyrum camini SY1 = JCM 12091
+  0.06	2	0	G	200414	                Caldisphaera
+  0.06	2	0	S	200415	                  Caldisphaera lagunensis
+  0.06	2	2	S1	1056495	                    Caldisphaera lagunensis DSM 15908
+  0.03	1	0	G	54249	                Thermodiscus
+  0.03	1	1	S	54250	                  Thermodiscus maritimus
+  0.13	4	0	O	685948	            Fervidicoccales
+  0.13	4	0	F	685949	              Fervidicoccaceae
+  0.13	4	0	G	685950	                Fervidicoccus
+  0.10	3	0	S	683846	                  Fervidicoccus fontis
+  0.10	3	3	S1	1163730	                    Fervidicoccus fontis Kam940
+  0.03	1	0	G1	2648369	                  unclassified Fervidicoccus
+  0.03	1	1	S	3391033	                    Fervidicoccus sp. SLHALR4
+  2.47	77	0	P	651137	        Nitrososphaerota
+  2.15	67	0	C	1643678	          Nitrososphaeria
+  1.12	35	0	O	31932	            Nitrosopumilales
+  1.12	35	0	F	338190	              Nitrosopumilaceae
+  0.96	30	0	G	338191	                Nitrosopumilus
+  0.48	15	0	G1	2619919	                  unclassified Nitrosopumilus
+  0.35	11	11	S	2024843	                    Candidatus Nitrosopumilus sp.
+  0.10	3	3	S	2795383	                    Nitrosopumilus sp. K4
+  0.03	1	1	S	3569261	                    Nitrosopumilus sp. S4
+  0.16	5	5	S	1470067	                  Nitrosopumilus ureiphilus
+  0.13	4	4	S	718286	                  Nitrosopumilus zosterae
+  0.06	2	2	S	1229909	                  Candidatus Nitrosopumilus sediminis
+  0.06	2	2	S	1959104	                  Nitrosopumilus oxyclinae
+  0.03	1	1	S	1580092	                  Nitrosopumilus adriaticus
+  0.03	1	1	S	1582439	                  Nitrosopumilus piranensis
+  0.10	3	0	G	1007082	                Nitrosarchaeum
+  0.10	3	0	G1	2641124	                  unclassified Nitrosarchaeum
+  0.10	3	3	S	2259673	                    Nitrosarchaeum sp. AC2
+  0.06	2	0	G	1993653	                Candidatus Nitrosomarinus
+  0.06	2	2	S	1898749	                  Candidatus Nitrosomarinus catalinensis
+  0.90	28	0	O	1033996	            Nitrososphaerales
+  0.90	28	0	F	1033997	              Nitrososphaeraceae
+  0.74	23	1	G	1826864	                Candidatus Nitrosocosmicus
+  0.48	15	0	G1	2625419	                  unclassified Candidatus Nitrosocosmicus
+  0.32	10	10	S	3141785	                    Candidatus Nitrosocosmicus sp. T
+  0.16	5	5	S	3141786	                    Candidatus Nitrosocosmicus sp. R
+  0.13	4	4	S	1826872	                  Candidatus Nitrosocosmicus hydrocola
+  0.10	3	3	S	1353260	                  Candidatus Nitrosocosmicus oleophilus
+  0.16	5	0	G	497726	                Nitrososphaera
+  0.10	3	0	S	1459637	                  Candidatus Nitrososphaera evergladensis
+  0.10	3	3	S1	1459636	                    Candidatus Nitrososphaera evergladensis SR1
+  0.06	2	2	S	1034015	                  Nitrososphaera viennensis
+  0.06	2	0	O	1968909	            Candidatus Nitrosocaldales
+  0.06	2	0	F	1968910	              Candidatus Nitrosocaldaceae
+  0.06	2	2	G	498374	                Candidatus Nitrosocaldus
+  0.06	2	0	O	3373481	            Nitrosotaleales
+  0.06	2	0	F	3373482	              Nitrosotaleaceae
+  0.06	2	0	G	1078904	                Nitrosotalea
+  0.06	2	2	S	1903276	                  Candidatus Nitrosotalea okcheonensis
+  0.32	10	0	P1	651142	          Nitrososphaerota incertae sedis
+  0.26	8	0	G	1825023	            Candidatus Nitrosotenuis
+  0.13	4	0	G1	2647429	              unclassified Candidatus Nitrosotenuis
+  0.13	4	4	S	2259672	                Candidatus Nitrosotenuis sp. DW1
+  0.06	2	2	S	1846278	              Candidatus Nitrosotenuis aquarius
+  0.03	1	1	S	1353246	              Candidatus Nitrosotenuis chungbukensis
+  0.03	1	1	S	1603555	              Candidatus Nitrosotenuis cloacae
+  0.06	2	0	G	1593364	            Candidatus Nitrosopelagicus
+  0.06	2	2	S	1410606	              Candidatus Nitrosopelagicus brevis
+  0.51	16	0	K	1935183	      Promethearchaeati
+  0.51	16	0	P	3366641	        Promethearchaeota
+  0.51	16	0	C	3366642	          Promethearchaeia
+  0.51	16	0	O	3366643	            Promethearchaeales
+  0.51	16	0	F	3366644	              Promethearchaeaceae
+  0.45	14	0	G	1655637	                Candidatus Lokiarchaeum
+  0.45	14	14	S	2951803	                  Candidatus Lokiarchaeum ossiferum
+  0.06	2	0	G	3366645	                Promethearchaeum
+  0.06	2	2	S	2594042	                  Promethearchaeum syntrophicum
+  0.19	6	0	K	1783276	      Nanobdellati
+  0.19	6	0	P	1462430	        Candidatus Nanohalarchaeota
+  0.19	6	0	P1	2856064	          Candidatus Nanohalarchaeota incertae sedis
+  0.16	5	0	G	3157592	            Candidatus Nanohalococcus
+  0.16	5	5	S	2978047	              Candidatus Nanohalococcus occultus
+  0.03	1	0	G	3157591	            Candidatus Nanohalovita
+  0.03	1	1	S	2978046	              Candidatus Nanohalovita haloferacivicina
+ 17.44	544	21	R1	10239	  Viruses
+  7.60	237	0	R2	2731341	    Duplodnaviria
+  7.60	237	1	K	2731360	      Heunggongvirae
+  6.89	215	0	P	2731618	        Uroviricota
+  6.89	215	6	C	2731619	          Caudoviricetes
+  1.25	39	0	O	3420545	            Pantevenvirales
+  0.58	18	0	F	2946160	              Kyanoviridae
+  0.06	2	0	G	3044824	                Shenzhenivirus
+  0.06	2	0	S	3060701	                  Shenzhenivirus sszbm1
+  0.06	2	2	S1	2926475	                    Synechococcus phage S-SZBM1
+  0.06	2	0	G	2948839	                Nilusvirus
+  0.06	2	0	S	2956223	                  Nilusvirus ssm2
+  0.06	2	2	S1	444860	                    Synechococcus phage S-SM2
+  0.06	2	0	G	2733107	                Kanaloavirus
+  0.06	2	0	S	2734111	                  Kanaloavirus scam9
+  0.06	2	2	S1	1883369	                    Synechococcus phage S-CAM9
+  0.06	2	2	G	2733109	                Leucotheavirus
+  0.03	1	0	G	2948838	                Neritesvirus
+  0.03	1	0	S	2956221	                  Neritesvirus scam8
+  0.03	1	1	S1	754038	                    Synechococcus phage S-CAM8
+  0.03	1	0	G	2733133	                Tamkungvirus
+  0.03	1	0	S	2734145	                  Tamkungvirus ST4
+  0.03	1	1	S1	2268578	                    Synechococcus phage S-T4
+  0.03	1	0	G	2948803	                Lipsvirus
+  0.03	1	0	S	2956125	                  Lipsvirus ssm7
+  0.03	1	1	S1	445686	                    Synechococcus phage S-SSM7
+  0.03	1	0	G	2948809	                Macariavirus
+  0.03	1	0	S	2956144	                  Macariavirus tuscon14g
+  0.03	1	1	S1	1493512	                    Synechococcus phage ACG-2014g
+  0.03	1	0	G	2733117	                Neptunevirus
+  0.03	1	0	S	2734122	                  Neptunevirus srim50
+  0.03	1	1	S1	687803	                    Cyanophage S-RIM50
+  0.03	1	0	G	2733113	                Mazuvirus
+  0.03	1	0	S	2734118	                  Mazuvirus scam7
+  0.03	1	1	S1	1883368	                    Synechococcus phage S-CAM7
+  0.03	1	0	G	2733100	                Charybdisvirus
+  0.03	1	0	S	2734102	                  Charybdisvirus scam3
+  0.03	1	1	S1	1883366	                    Synechococcus phage S-CAM3
+  0.03	1	1	G	2733098	                Brizovirus
+  0.03	1	0	G	2733096	                Bellamyvirus
+  0.03	1	0	S	2734095	                  Bellamyvirus bellamy
+  0.03	1	1	S1	2023996	                    Synechococcus phage Bellamy
+  0.03	1	1	G	2733092	                Atlauavirus
+  0.54	17	1	F	2946170	              Straboviridae
+  0.13	4	0	F1	1198136	                Tevenvirinae
+  0.06	2	0	G	1914165	                  Dhakavirus
+  0.03	1	0	S	1914194	                    Dhakavirus JS10
+  0.03	1	1	S1	576790	                      Escherichia phage JS10
+  0.03	1	0	S	2560447	                    Dhakavirus mx01
+  0.03	1	1	S1	1837930	                      Escherichia phage MX01
+  0.03	1	0	G	10663	                  Tequatrovirus
+  0.03	1	0	S	1914206	                    Tequatrovirus pss1
+  0.03	1	1	S1	1551641	                      Shigella phage pSs-1
+  0.03	1	0	G	1985329	                  Moonvirus
+  0.03	1	0	S	1985341	                    Moonvirus merlin
+  0.03	1	1	S1	1675602	                      Citrobacter phage Merlin
+  0.13	4	0	G	2842979	                Pseudotevenvirus
+  0.13	4	4	S	2843956	                  Pseudotevenvirus miller
+  0.10	3	0	F1	2842519	                Twarogvirinae
+  0.03	1	1	G	2842716	                  Hadassahvirus
+  0.03	1	0	G	2842819	                  Lasallevirus
+  0.03	1	0	S	3430339	                    Lasallevirus Acj61
+  0.03	1	0	S1	2843629	                      Acinetobacter virus Acj61
+  0.03	1	1	S2	760732	                        Acinetobacter phage Acj61
+  0.03	1	0	F2	2853023	                  unclassified Twarogvirinae
+  0.03	1	1	S	762660	                    Acinetobacter phage Ac42
+  0.06	2	0	G	2948770	                Jiangsuvirus
+  0.06	2	0	S	2956010	                  Jiangsuvirus pspyzu05
+  0.06	2	2	S1	1983556	                    Pseudomonas phage PspYZU05
+  0.03	1	1	G	1985328	                Slopekvirus
+  0.03	1	0	G	2560244	                Tulanevirus
+  0.03	1	0	S	2956561	                  Tulanevirus 50ahydr13pp
+  0.03	1	1	S1	2163978	                    Aeromonas phage 50AhydR13PP
+  0.03	1	0	G	2948831	                Mylasvirus
+  0.03	1	0	S	1914020	                  Mylasvirus persius
+  0.03	1	1	S1	115992	                    Vibrio phage nt-1
+  0.13	4	0	F	2169529	              Ackermannviridae
+  0.03	1	0	F1	2169531	                Cvivirinae
+  0.03	1	1	G	2169536	                  Kuttervirus
+  0.03	1	0	F1	2175602	                unclassified Ackermannviridae
+  0.03	1	1	S	1785960	                  Ralstonia phage RSP15
+  0.03	1	0	G	2841276	                Campanilevirus
+  0.03	1	0	S	2841282	                  Campanilevirus YC
+  0.03	1	1	S1	2267403	                    Vibrio phage YC
+  0.03	1	0	G	2841277	                Kujavirus
+  0.03	1	0	S	2841283	                  Kujavirus kuja
+  0.03	1	1	S1	2686437	                    Vibrio phage vB_VchM_Kuja
+  0.42	13	3	C1	2788787	            unclassified Caudoviricetes
+  0.06	2	2	S	1582152	              Clostridium phage phiCD211
+  0.06	2	2	S	1357714	              Caulobacter phage Cr30
+  0.03	1	1	S	754053	              Paenibacillus phage PG1
+  0.03	1	1	S	12336	              Clostridium phage c-st
+  0.03	1	1	S	1150991	              Sphingomonas phage PAU
+  0.03	1	1	S	157924	              Streptococcus phage SM1
+  0.03	1	1	S	941969	              Liberibacter phage SC1
+  0.03	1	1	S	1852629	              Acinetobacter phage vB_AbaS_TRS1
+  0.32	10	0	F	2731690	            Demerecviridae
+  0.19	6	0	F1	2732013	              Markadamsvirinae
+  0.13	4	1	G	2732017	                Epseptimavirus
+  0.03	1	0	S	2732035	                  Epseptimavirus Sw2
+  0.03	1	1	S1	2316014	                    Salmonella phage Sw2
+  0.03	1	0	S	3428556	                  Epseptimavirus UTK0009
+  0.03	1	1	S1	3028908	                    Salmonella phage vB_SenS_UTK0009
+  0.03	1	0	S	3428555	                  Epseptimavirus trudiroth
+  0.03	1	1	S1	2851994	                    Escherichia phage TrudiRoth
+  0.06	2	1	G	187218	                Tequintavirus
+  0.03	1	0	S	3432742	                  Tequintavirus GSP044
+  0.03	1	1	S1	2980089	                    Salmonella phage GSP044
+  0.03	1	0	G	2560210	              Priunavirus
+  0.03	1	0	S	2956338	                Priunavirus PSTCR5
+  0.03	1	1	S1	2783547	                  Providencia phage PSTCR5
+  0.03	1	0	F1	2732012	              Ermolyevavirinae
+  0.03	1	0	G	2560112	                Cetovirus
+  0.03	1	0	S	2060092	                  Cetovirus ceto
+  0.03	1	1	S1	2570300	                    Vibrio phage Ceto
+  0.03	1	0	F1	2732014	              Mccorquodalevirinae
+  0.03	1	0	G	2560180	                Myunavirus
+  0.03	1	0	S	2560631	                  Myunavirus My1
+  0.03	1	1	S1	1204539	                    Pectobacterium phage My1
+  0.03	1	0	G	2732038	              Shenzhenvirus
+  0.03	1	0	S	2733999	                Shenzhenvirus AhSzw1
+  0.03	1	1	S1	2138299	                  Aeromonas phage AhSzw-1
+  0.32	10	0	F	2560065	            Herelleviridae
+  0.16	5	0	F1	2560070	              Bastillevirinae
+  0.06	2	0	G	1910931	                Agatevirus
+  0.06	2	0	S	1910935	                  Agatevirus agate
+  0.06	2	2	S1	1204533	                    Bacillus phage phiAGATE
+  0.06	2	2	G	1921016	                Nitunavirus
+  0.03	1	1	G	1911929	                Caeruleovirus
+  0.06	2	0	F1	2560071	              Brockvirinae
+  0.06	2	0	G	2732968	                Schiekvirus
+  0.03	1	0	S	3432288	                  Schiekvirus sv113
+  0.03	1	1	S1	2835638	                    Enterococcus phage 113
+  0.03	1	0	S	3432279	                  Schiekvirus Ccs1
+  0.03	1	1	S1	2922323	                    Enterococcus phage vB_OCPT_CCS1
+  0.03	1	0	F1	2560081	              Twortvirinae
+  0.03	1	0	G	1857843	                Kayvirus
+  0.03	1	0	S	1980962	                  Kayvirus rodi
+  0.03	1	1	S1	1572703	                    Staphylococcus phage phiIPLA-RODI
+  0.03	1	1	G	2732970	              Harbinvirus
+  0.03	1	0	F1	3152216	              Jasinskavirinae
+  0.03	1	1	G	1857844	                Pecentumvirus
+  0.29	9	0	O	3420540	            Autographivirales
+  0.13	4	0	F	3424635	              Autoscriptoviridae
+  0.03	1	0	F1	2731645	                Beijerinckvirinae
+  0.03	1	1	G	1985711	                  Friunavirus
+  0.03	1	0	F1	2731647	                Corkvirinae
+  0.03	1	0	G	2732920	                  Kantovirus
+  0.03	1	0	S	2733334	                    Kantovirus C171
+  0.03	1	1	S1	1777063	                      Pseudomonas phage YMC11/06/C171_PPU_BP
+  0.03	1	0	F1	2731652	                Slopekvirinae
+  0.03	1	1	G	1920774	                  Drulisvirus
+  0.03	1	0	G	2731945	                Jiaoyazivirus
+  0.03	1	0	S	2733922	                  Jiaoyazivirus RSB3
+  0.03	1	1	S1	1402875	                    Ralstonia phage RSB3
+  0.06	2	0	F	3424634	              Autonotataviridae
+  0.03	1	0	F1	3424850	                Gujervirinae
+  0.03	1	1	G	1985733	                  Pradovirus
+  0.03	1	0	G	2731973	                Scottvirus
+  0.03	1	0	S	2733954	                  Scottvirus scott
+  0.03	1	1	S1	2282912	                    Sphingomonas phage Scott
+  0.03	1	0	G	2731971	              Powvirus
+  0.03	1	0	S	2733950	                Powvirus S08C41
+  0.03	1	1	S1	743578	                  uncultured phage MedDCM-OCT-S08-C41
+  0.03	1	0	F	3424636	              Autosignataviridae
+  0.03	1	0	F1	2731650	                Molineuxvirinae
+  0.03	1	0	G	2732928	                  Vectrevirus
+  0.03	1	0	S	2047761	                    Vectrevirus mutPK1A2
+  0.03	1	1	S1	2783800	                      Escherichia phage mutPK1A2
+  0.03	1	0	G	2731941	              Gajwadongvirus
+  0.03	1	0	S	2733916	                Gajwadongvirus ECBP5
+  0.03	1	1	S1	1498172	                  Escherichia phage ECBP5
+  0.29	9	0	O	1978007	            Crassvirales
+  0.10	3	0	F	2942965	              Steigviridae
+  0.10	3	0	F1	2942967	                Asinivirinae
+  0.06	2	0	G	2948813	                  Mahstovirus
+  0.06	2	0	S	2956180	                    Mahstovirus faecalis
+  0.06	2	2	S1	2772062	                      uncultured phage cr106_1
+  0.03	1	0	G	2948867	                  Pipoluvirus
+  0.03	1	0	S	2956321	                    Pipoluvirus rarus
+  0.03	1	1	S1	2772069	                      uncultured phage cr108_1
+  0.06	2	0	F	2942963	              Crevaviridae
+  0.03	1	0	F1	2942973	                Doltivirinae
+  0.03	1	0	G	2948778	                  Kahucivirus
+  0.03	1	0	S	2956048	                    Kahucivirus intestinalis
+  0.03	1	1	S1	2772077	                      uncultured phage cr127_1
+  0.03	1	0	G	3700105	                Arseivirus
+  0.03	1	0	S	2956034	                  Arseivirus communis
+  0.03	1	1	S1	2986394	                    uncultured phage cr2_1
+  0.06	2	0	F	2942964	              Intestiviridae
+  0.06	2	0	F1	2942972	                Crudevirinae
+  0.03	1	0	G	2948684	                  Drivevirus
+  0.03	1	0	S	2955765	                    Drivevirus gastrointestinalis
+  0.03	1	1	S1	2986403	                      uncultured phage cr91_1
+  0.03	1	0	G	2948697	                  Endlipuvirus
+  0.03	1	0	S	2955861	                    Endlipuvirus intestinihominis
+  0.03	1	1	S1	2986404	                      uncultured phage cr17_1
+  0.06	2	0	F	2942966	              Suoliviridae
+  0.03	1	0	F1	2942977	                Uncouvirinae
+  0.03	1	0	G	2946811	                  Aurodevirus
+  0.03	1	0	S	2955384	                    Aurodevirus intestinalis
+  0.03	1	1	S1	2772088	                      uncultured phage cr114_1
+  0.03	1	0	G	3700224	                Sulruvirus
+  0.03	1	0	S	2955510	                  Sulruvirus americanus
+  0.03	1	1	S1	2772080	                    uncultured phage cr53_1
+  0.19	6	0	F	2842329	            Schitoviridae
+  0.10	3	0	F1	2842417	              Migulavirinae
+  0.10	3	0	G	1982594	                Luzseptimavirus
+  0.10	3	0	S	1982595	                  Luzseptimavirus KPP21
+  0.10	3	3	S1	1678082	                    Pseudomonas phage KPP21
+  0.06	2	0	F1	3044643	              Demetervirinae
+  0.06	2	0	G	3044653	                Acanvirus
+  0.06	2	0	S	3059695	                  Acanvirus Rheph22
+  0.06	2	2	S1	2836135	                    Rhizobium phage RHEph22
+  0.03	1	0	F1	2842422	              Rhodovirinae
+  0.03	1	0	G	2842545	                Aorunvirus
+  0.03	1	1	S	2846074	                  Aorunvirus V12
+  0.16	5	0	F	3152113	            Chimalliviridae
+  0.03	1	0	F1	2842518	              Gorgonvirinae
+  0.03	1	0	G	2560238	                Tidunavirus
+  0.03	1	0	S	2560834	                  Tidunavirus pTD1
+  0.03	1	1	S1	1938577	                    Vibrio phage pTD1
+  0.03	1	0	G	1984786	              Elvirus
+  0.03	1	0	S	1984787	                Elvirus EL
+  0.03	1	1	S1	273133	                  Pseudomonas phage EL
+  0.03	1	0	G	2733105	              Goslarvirus
+  0.03	1	0	S	2734109	                Goslarvirus goslar
+  0.03	1	1	S1	2502409	                  Escherichia phage vB_EcoM_Goslar
+  0.03	1	0	G	2560190	              Noxifervirus
+  0.03	1	0	S	2560671	                Noxifervirus noxifer
+  0.03	1	1	S1	2006684	                  Pseudomonas phage Noxifer
+  0.03	1	0	G	3044758	              Meadowvirus
+  0.03	1	0	S	3060193	                Meadowvirus AH04
+  0.03	1	1	S1	2869569	                  Erwinia phage AH04
+  0.16	5	0	F	2943001	            Casjensviridae
+  0.06	2	0	G	2943011	              Lavrentievavirus
+  0.06	2	0	S	2956103	                Lavrentievavirus E21
+  0.06	2	2	S1	2663325	                  Escherichia phage E21
+  0.03	1	1	G	1623283	              Chivirus
+  0.03	1	0	G	2843478	              Yonseivirus
+  0.03	1	1	S	2845093	                Yonseivirus N137
+  0.03	1	0	G	2943014	              Phobosvirus
+  0.03	1	0	S	2956315	                Phobosvirus PspYZU01
+  0.03	1	1	S1	1983555	                  Pseudomonas phage PspYZU01
+  0.13	4	0	F	3424631	            Andersonviridae
+  0.13	4	0	F1	1985285	              Ounavirinae
+  0.10	3	0	G	1198140	                Felixounavirus
+  0.06	2	0	S	2560723	                  Felixounavirus BPS15Q2
+  0.06	2	2	S1	1857100	                    Salmonella phage BPS15Q2
+  0.03	1	0	S	2560439	                  Felixounavirus Alf5
+  0.03	1	1	S1	1873990	                    Escherichia phage vB_EcoM_Alf5
+  0.03	1	1	G	1985293	                Kolesnikvirus
+  0.13	4	0	G	2948914	            Stormageddonvirus
+  0.13	4	0	S	2956470	              Stormageddonvirus Stormageddon
+  0.13	4	4	S1	2656541	                Gordonia phage Stormageddon
+  0.10	3	0	G	2560086	            Alcyoneusvirus
+  0.10	3	0	S	2560541	              Alcyoneusvirus K641
+  0.10	3	3	S1	1439894	                Klebsiella phage K64-1
+  0.10	3	0	F	3044455	            Aliceevansviridae
+  0.06	2	0	G	1623303	              Brussowvirus
+  0.06	2	0	S	85154	                Brussowvirus bvO1205
+  0.06	2	2	S1	2681626	                  Streptococcus phage 01205
+  0.03	1	1	G	1623304	              Moineauvirus
+  0.10	3	0	C1	2946648	            Weiservirinae
+  0.06	2	1	G	1623306	              Timquatrovirus
+  0.03	1	0	S	2956533	                Timquatrovirus zoeJ
+  0.03	1	1	S1	1486427	                  Mycobacterium phage ZoeJ
+  0.03	1	0	G	2946797	              Anayavirus
+  0.03	1	0	S	1034152	                Anayavirus anaya
+  0.03	1	1	S1	2902832	                  Mycobacterium phage Anaya
+  0.10	3	0	F	2946173	            Vilmaviridae
+  0.10	3	1	F1	2946636	              Lclasvirinae
+  0.03	1	0	G	2948705	                Faithunavirus
+  0.03	1	0	S	2955880	                  Faithunavirus archie
+  0.03	1	1	S1	1718599	                    Mycobacterium phage Archie
+  0.03	1	1	G	2948808	                Lumosvirus
+  0.10	3	0	C1	3044646	            Joanripponvirinae
+  0.06	2	1	G	3044849	              Tsamsavirus
+  0.03	1	0	S	3060752	                Tsamsavirus izhevsk
+  0.03	1	1	S1	2724322	                  Bacillus phage Izhevsk
+  0.03	1	0	G	3044772	              Natevirus
+  0.03	1	0	S	3060406	                Natevirus nate
+  0.03	1	1	S1	2894788	                  Bacillus phage vB_BanS_Nate
+  0.06	2	0	G	2560128	            Eneladusvirus
+  0.06	2	0	S	2560849	              Eneladusvirus Yen904
+  0.06	2	2	S1	2052742	                Yersinia phage fHe-Yen9-04
+  0.06	2	1	G	1623305	            Skunavirus
+  0.03	1	0	S	2845402	              Skunavirus CHPC965
+  0.03	1	1	S1	2675257	                Lactococcus phage CHPC965
+  0.06	2	0	G	1918017	            Helsingorvirus
+  0.06	2	0	S	1918194	              Helsingorvirus Cba171
+  0.06	2	2	S1	1327980	                Cellulophaga phage phi17:1
+  0.06	2	0	C1	3152206	            Daemsvirinae
+  0.03	1	0	G	3152636	              Elesarvirus
+  0.03	1	0	S	3428462	                Elesarvirus elesar
+  0.03	1	1	S1	2510522	                  Arthrobacter phage Elesar
+  0.03	1	1	G	3152637	              Nanditavirus
+  0.06	2	0	G	2843367	            Colneyvirus
+  0.03	1	0	S	2843966	              Colneyvirus CDKM15
+  0.03	1	1	S1	1868595	                Clostridium phage CDKM15
+  0.03	1	0	S	2843967	              Colneyvirus CDKM9
+  0.03	1	1	S1	1868594	                Clostridium phage CDKM9
+  0.06	2	0	G	2843406	            Kungbxnavirus
+  0.06	2	0	S	2846436	              Kungbxnavirus pT24
+  0.06	2	2	S1	1880590	                Tenacibaculum phage pT24
+  0.06	2	0	F	3424678	            Trautnerviridae
+  0.06	2	0	F1	3424860	              Polsinellivirinae
+  0.06	2	2	G	3424939	                Rivavirus
+  0.06	2	0	G	2843376	            Donellivirus
+  0.06	2	0	S	1084719	              Donellivirus gee
+  0.06	2	2	S1	2884420	                Bacillus phage G
+  0.06	2	0	C1	2946646	            Stephanstirmvirinae
+  0.06	2	1	G	2948775	              Justusliebigvirus
+  0.03	1	0	S	2956041	                Justusliebigvirus phi92
+  0.03	1	1	S1	948870	                  Escherichia phage phi92
+  0.06	2	0	C1	2842530	            Trabyvirinae
+  0.06	2	2	G	2843051	              Slepowronvirus
+  0.06	2	0	C1	2842522	            Azeredovirinae
+  0.06	2	0	G	1623298	              Phietavirus
+  0.06	2	0	S	320840	                Phietavirus pv37
+  0.06	2	2	S1	2936813	                  Staphylococcus phage 37
+  0.06	2	0	F	2842328	            Salasmaviridae
+  0.03	1	0	G	2842869	              Mingyongvirus
+  0.03	1	0	S	2843786	                Mingyongvirus VMY22
+  0.03	1	1	S1	1734382	                  Bacillus phage VMY22
+  0.03	1	0	G	2948760	              Huangshavirus
+  0.03	1	0	S	2955986	                Huangshavirus dlcuna
+  0.03	1	1	S1	2777318	                  Bacillus phage DLc1
+  0.06	2	0	F	2946167	            Peduoviridae
+  0.03	1	0	G	140410	              Peduovirus
+  0.03	1	1	S	2844218	                Peduovirus P22H4
+  0.03	1	0	G	2732978	              Eganvirus
+  0.03	1	0	S	2846110	                Eganvirus SW9
+  0.03	1	1	S1	2592223	                  Salmonella phage SW9
+  0.06	2	0	F	2731691	            Drexlerviridae
+  0.03	1	1	G	1920860	              Webervirus
+  0.03	1	0	F1	2732047	              Tempevirinae
+  0.03	1	0	G	3153272	                Jahatvirus
+  0.03	1	0	S	3429990	                  Jahatvirus MG145
+  0.03	1	1	S1	2562601	                    Escherichia phage Jahat_MG145
+  0.03	1	0	G	2560099	            Bendigovirus
+  0.03	1	0	S	2560495	              Bendigovirus GMA6
+  0.03	1	1	S1	1647285	                Gordonia phage GMA6
+  0.03	1	1	G	3044682	            Carnodivirus
+  0.03	1	0	G	2169656	            Saundersvirus
+  0.03	1	0	S	2170234	              Saundersvirus Tp84
+  0.03	1	1	S1	1965361	                Geobacillus phage TP-84
+  0.03	1	0	G	2169625	            Svunavirus
+  0.03	1	0	S	2170221	              Svunavirus GBSV1
+  0.03	1	1	S1	365048	                Geobacillus phage GBSV1
+  0.03	1	0	C1	2169601	            Nymbaxtervirinae
+  0.03	1	0	G	2169636	              Nymphadoravirus
+  0.03	1	0	S	3060431	                Nymphadoravirus thankyoujordi
+  0.03	1	1	S1	2571252	                  Gordonia phage ThankyouJordi
+  0.03	1	0	C1	1982878	            Pclasvirinae
+  0.03	1	1	G	1983734	              Fishburnevirus
+  0.03	1	0	C1	1982876	            Bclasvirinae
+  0.03	1	0	G	2948877	              Quesadillavirus
+  0.03	1	0	S	2956353	                Quesadillavirus quesadilla
+  0.03	1	1	S1	2664226	                  Mycobacterium phage Quesadilla
+  0.03	1	0	G	2948926	            Timshelvirus
+  0.03	1	0	S	2956535	              Timshelvirus SWU2
+  0.03	1	1	S1	2077150	                Mycobacterium phage SWU2
+  0.03	1	1	G	2948946	            Veracruzvirus
+  0.03	1	0	G	1982554	            Papyrusvirus
+  0.03	1	0	S	1982555	              Papyrusvirus papyrus
+  0.03	1	1	S1	1383056	                Mycobacterium phage Papyrus
+  0.03	1	0	F	3044473	            Pootjesviridae
+  0.03	1	0	G	3044739	              Innesvirus
+  0.03	1	0	S	3060052	                Innesvirus RL2RES
+  0.03	1	1	S1	103371	                  Rhizobium phage RL2RES
+  0.03	1	0	F	3044479	            Stanwilliamsviridae
+  0.03	1	0	F1	2946625	              Boydwoodruffvirinae
+  0.03	1	0	G	2843400	                Karimacvirus
+  0.03	1	0	S	3430112	                  Karimacvirus karimac
+  0.03	1	0	S1	2846401	                    Streptomyces virus Karimac
+  0.03	1	1	S2	2283303	                      Streptomyces phage Karimac
+  0.03	1	1	G	186764	            Fromanvirus
+  0.03	1	0	G	2843427	            Myoalterovirus
+  0.03	1	0	S	2843681	              Myoalterovirus PT11V22
+  0.03	1	1	S1	2704031	                Alteromonas phage vB_AmeM_PT11-V22
+  0.03	1	0	G	2733114	            Mushuvirus
+  0.03	1	0	S	2734119	              Mushuvirus mushu
+  0.03	1	1	S1	2070185	                Faecalibacterium phage FP_Mushu
+  0.03	1	0	G	2733088	            Alexandravirus
+  0.03	1	0	S	3059700	              Alexandravirus SNUABM1
+  0.03	1	1	S1	2869543	                Erwinia phage pEa_SNUABM_1
+  0.03	1	0	C1	2732614	            Tybeckvirinae
+  0.03	1	0	G	2733161	              Lidleunavirus
+  0.03	1	0	S	2734208	                Lidleunavirus Ldl1
+  0.03	1	1	S1	1552735	                  Lactobacillus phage Ldl1
+  0.03	1	0	F	2731689	            Chaseviridae
+  0.03	1	0	F1	2842418	              Nefertitivirinae
+  0.03	1	0	G	3153013	                Liaoningvirus
+  0.03	1	0	S	3430370	                  Liaoningvirus VPs20
+  0.03	1	1	S1	2978980	                    Vibrio phage vB_VpaM_VPs20
+  0.03	1	0	C1	2842526	            Gutmannvirinae
+  0.03	1	0	G	3152902	              Layangavirus
+  0.03	1	0	S	3430341	                Layangavirus LY1
+  0.03	1	1	S1	2950459	                  Bacillus phage vB_BceS_LY1
+  0.03	1	0	G	2560237	            Thornevirus
+  0.03	1	0	S	2560336	              Thornevirus SP15
+  0.03	1	1	S1	1792032	                Bacillus phage SP-15
+  0.03	1	0	G	2843344	            Alachuavirus
+  0.03	1	0	S	2846673	              Alachuavirus Xp15
+  0.03	1	1	S1	322855	                Xanthomonas phage Xp15
+  0.03	1	0	G	2843351	            Audreyjarvisvirus
+  0.03	1	0	S	2845188	              Audreyjarvisvirus AM1
+  0.03	1	1	S1	1965467	                Lactococcus phage AM1
+  0.03	1	0	G	2843401	            Klausavirus
+  0.03	1	0	S	2843728	              Klausavirus lymara
+  0.03	1	1	S1	2599828	                Arthrobacter phage Lymara
+  0.03	1	0	G	2843415	            Latrobevirus
+  0.03	1	0	S	2844309	              Latrobevirus FNU1
+  0.03	1	1	S1	2530024	                Fusobacterium phage Fnu1
+  0.03	1	0	G	2843425	            Muldoonvirus
+  0.03	1	0	S	2846182	              Muldoonvirus muldoon
+  0.03	1	1	S1	2601678	                Serratia phage Muldoon
+  0.03	1	0	C1	2946628	            Ceeclamvirinae
+  0.03	1	0	G	2948833	              Myrnavirus
+  0.03	1	0	S	2956212	                Myrnavirus myrna
+  0.03	1	1	S1	546805	                  Mycobacterium phage Myrna
+  0.03	1	1	G	2843444	            Ravarandavirus
+  0.03	1	0	G	2560151	            Iodovirus
+  0.03	1	0	S	2560530	              Iodovirus PLPE
+  0.03	1	1	S1	551895	                Iodobacter phage PhiPLPE
+  0.03	1	0	G	2843449	            Sandinevirus
+  0.03	1	0	G1	2852760	              unclassified Sandinevirus
+  0.03	1	1	S	151536	                Lactococcus phage bIL286
+  0.03	1	0	G	2843463	            Takahashivirus
+  0.03	1	0	S	10683	              Takahashivirus PBS1
+  0.03	1	1	S1	2884423	                Bacillus phage PBS1
+  0.03	1	0	O	2942680	            Thumleimavirales
+  0.03	1	0	F	2946190	              Hafunaviridae
+  0.03	1	1	G	2843389	                Haloferacalesvirus
+  0.03	1	0	F	2946155	            Aggregaviridae
+  0.03	1	0	G	2948754	              Harrekavirus
+  0.03	1	0	S	2955982	                Harrekavirus harreka
+  0.03	1	1	S1	2745673	                  Olleya phage Harreka_1
+  0.03	1	0	F	2946157	            Duneviridae
+  0.03	1	0	G	2843408	              Labanvirus
+  0.03	1	0	S	2844289	                Labanvirus laban
+  0.03	1	1	S1	2686250	                  Flavobacterium phage vB_FspS_laban6-1
+  0.03	1	0	F	2946165	            Orlajensenviridae
+  0.03	1	0	F1	2946642	              Pelczarvirinae
+  0.03	1	0	G	2948855	                Paopuvirus
+  0.03	1	0	S	2956257	                  Paopuvirus azizam
+  0.03	1	1	S1	2656547	                    Microbacterium phage Azizam
+  0.03	1	0	F	2946166	            Pachyviridae
+  0.03	1	0	G	2946814	              Bacelvirus
+  0.03	1	0	S	2955393	                Bacelvirus phi46tres
+  0.03	1	1	S1	1327985	                  Cellulophaga phage phi46:3
+  0.03	1	0	F	2946175	            Zierdtviridae
+  0.03	1	0	F1	2946629	              Emilbogenvirinae
+  0.03	1	0	G	3152691	                Commandariavirus
+  0.03	1	0	S	3428071	                  Commandariavirus commandaria
+  0.03	1	1	S1	3038364	                    Gordonia phage Commandaria
+  0.03	1	0	F	3424638	            Berryhillviridae
+  0.03	1	0	G	2843471	              Vibakivirus
+  0.03	1	0	S	2843733	                Vibakivirus vibaki
+  0.03	1	1	S1	2593333	                  Arthrobacter phage Vibaki
+  0.03	1	0	F	3680502	            Mtkvariviridae
+  0.03	1	0	F1	3044644	              Gordonclarkvirinae
+  0.03	1	1	G	680277	                Kuravirus
+  0.03	1	0	G	542959	            Rauchvirus
+  0.03	1	0	S	194699	              Rauchvirus BPP1
+  0.03	1	1	S1	2885909	                Bordetella phage BPP-1
+  0.03	1	0	G	3044831	            Sixamavirus
+  0.03	1	0	S	3060713	              Sixamavirus sixama
+  0.03	1	1	S1	2653271	                Gordonia phage Sixama
+  0.03	1	0	G	1623299	            Phifelvirus
+  0.03	1	0	S	1633151	              Phifelvirus FL3
+  0.03	1	1	S1	673837	                Enterococcus phage phiFL3A
+  0.03	1	0	F	3700684	            Hirszfeldviridae
+  0.03	1	1	G	3700815	              Sichuanvirus
+  0.03	1	0	F	3700689	            Luriaviridae
+  0.03	1	0	G	3700806	              Queenastridvirus
+  0.03	1	0	S	3703471	                Queenastridvirus Acibel004
+  0.03	1	1	S1	1481186	                  Acinetobacter phage vB_AbaM_Acibel004
+  0.03	1	0	C1	1911928	            Vequintavirinae
+  0.03	1	0	G	2842727	              Henunavirus
+  0.03	1	0	S	2844163	                Henunavirus hena1
+  0.03	1	1	S1	2678601	                  Erwinia phage Hena1
+  0.03	1	0	G	1720324	            Hollowayvirus
+  0.03	1	0	S	1273707	              Hollowayvirus H66
+  0.03	1	1	S1	2928683	                Pseudomonas phage H66
+  0.03	1	0	G	1623309	            Xipdecavirus
+  0.03	1	0	S	329254	              Xipdecavirus OP1
+  0.03	1	1	S1	2994040	                Xanthomonas phage OP1
+  0.03	1	0	C1	3424864	            Mcshanvirinae
+  0.03	1	1	G	3424927	              Adrianbuildvirus
+  0.03	1	0	F	3424654	            Jeanschmidtviridae
+  0.03	1	0	G	2733153	              Colossusvirus
+  0.03	1	0	S	2734195	                Colossusvirus PW
+  0.03	1	1	S1	2283271	                  Caulobacter phage CcrPW
+  0.03	1	0	G	1921434	            Psavirus
+  0.03	1	0	S	1921436	              Psavirus PSA
+  0.03	1	1	S1	171618	                Listeria phage PSA
+  0.03	1	0	G	3044768	            Mollymurvirus
+  0.03	1	0	S	3060390	              Mollymurvirus mollymur
+  0.03	1	1	S1	2590895	                Gordonia phage Mollymur
+  0.03	1	0	F	3424640	            Casidaviridae
+  0.03	1	0	G	2733192	              Manhattanvirus
+  0.03	1	0	S	2734250	                Manhattanvirus drmanhattan
+  0.03	1	1	S1	2419955	                  Arthrobacter phage DrManhattan
+  0.03	1	0	G	3152995	            Chymeravirus
+  0.03	1	0	S	3427943	              Chymeravirus chymera
+  0.03	1	1	S1	1821728	                Streptomyces phage Chymera
+  0.67	21	0	P	2731361	        Peploviricota
+  0.67	21	0	C	2731363	          Herviviricetes
+  0.67	21	0	O	548681	            Herpesvirales
+  0.42	13	0	F	3044472	              Orthoherpesviridae
+  0.22	7	0	F1	10293	                Alphaherpesvirinae
+  0.06	2	0	G	10294	                  Simplexvirus
+  0.03	1	0	S	3050305	                    Simplexvirus macacinealpha1
+  0.03	1	1	S1	10325	                      Macacine alphaherpesvirus 1
+  0.03	1	0	S	3050345	                    Simplexvirus pteropodidalpha1
+  0.03	1	1	S1	1343901	                      Pteropodid alphaherpesvirus 1
+  0.06	2	0	G	10319	                  Varicellovirus
+  0.03	1	0	S	3050251	                    Varicellovirus canidalpha1
+  0.03	1	1	S1	170325	                      Canid alphaherpesvirus 1
+  0.03	1	0	S	3050284	                    Varicellovirus felidalpha1
+  0.03	1	1	S1	10334	                      Felid alphaherpesvirus 1
+  0.06	2	0	G	180255	                  Iltovirus
+  0.03	1	0	S	3050286	                    Iltovirus gallidalpha1
+  0.03	1	1	S1	10386	                      Gallid alphaherpesvirus 1
+  0.03	1	0	S	3050344	                    Iltovirus psittacidalpha1
+  0.03	1	1	S1	50294	                      Psittacid alphaherpesvirus 1
+  0.03	1	0	G	180252	                  Mardivirus
+  0.03	1	0	S	3050267	                    Mardivirus columbidalpha1
+  0.03	1	1	S1	93386	                      Columbid alphaherpesvirus 1
+  0.16	5	0	F1	10357	                Betaherpesvirinae
+  0.10	3	0	G	10358	                  Cytomegalovirus
+  0.06	2	0	S	3050319	                    Cytomegalovirus mandrillinebeta1
+  0.06	2	0	S1	2560581	                      Mandrilline betaherpesvirus 1
+  0.06	2	2	S2	1654930	                        Mandrillus leucophaeus cytomegalovirus
+  0.03	1	0	G1	342596	                    unclassified Cytomegalovirus
+  0.03	1	1	S	1919083	                      Cynomolgus cytomegalovirus
+  0.03	1	0	G	40272	                  Roseolovirus
+  0.03	1	0	G1	431037	                    unclassified Roseolovirus
+  0.03	1	1	S	1940555	                      Murine roseolovirus
+  0.03	1	0	G	548689	                  Proboscivirus
+  0.03	1	0	G1	548912	                    unclassified Proboscivirus
+  0.03	1	0	S	548913	                      Elephant endotheliotropic herpesvirus 3
+  0.03	1	1	S1	1329409	                        Elephant endotheliotropic herpesvirus 3A
+  0.03	1	0	F1	10374	                Gammaherpesvirinae
+  0.03	1	0	G	10379	                  Rhadinovirus
+  0.03	1	0	S	3050350	                    Rhadinovirus saimiriinegamma2
+  0.03	1	1	S1	10381	                      Saimiriine gammaherpesvirus 2
+  0.26	8	0	F	548682	              Alloherpesviridae
+  0.16	5	0	G	3044671	                Batravirus
+  0.13	4	0	G1	1987508	                  unclassified Batrachovirus
+  0.13	4	4	S	2282206	                    Bufonid herpesvirus 1
+  0.03	1	0	S	3050346	                  Batravirus ranidallo1
+  0.03	1	1	S1	85655	                    Ranid herpesvirus 1
+  0.06	2	0	G	3044737	                Ictavirus
+  0.03	1	0	S	3050133	                  Ictavirus acipenseridallo2
+  0.03	1	1	S1	320884	                    white sturgeon herpesvirus 2
+  0.03	1	0	S	3050302	                  Ictavirus ictaluridallo2
+  0.03	1	1	S1	508441	                    Ictalurid herpesvirus 2
+  0.03	1	0	G	3044698	                Cyvirus
+  0.03	1	0	S	3050269	                  Cyvirus cyprinidallo1
+  0.03	1	1	S1	317858	                    Cyprinid herpesvirus 1
+  4.33	135	0	R2	2732004	    Varidnaviria
+  4.33	135	0	K	2732005	      Bamfordvirae
+  4.17	130	0	P	2732007	        Nucleocytoviricota
+  3.33	104	0	C	2732523	          Megaviricetes
+  2.28	71	0	O	2732554	            Imitervirales
+  2.02	63	0	O1	3700712	              Orthomivirineae
+  2.02	63	0	F	549779	                Mimiviridae
+  1.54	48	0	F1	3044648	                  Megamimivirinae
+  0.51	16	3	G	3044761	                    Megavirus
+  0.29	9	0	S	3060302	                      Megavirus powaiense
+  0.29	9	9	S1	1842663	                        Powai lake megavirus
+  0.13	4	0	S	3060301	                      Megavirus chilense
+  0.13	4	4	S1	1094892	                        Megavirus chiliensis
+  0.32	10	0	G	2094720	                    Tupanvirus
+  0.16	5	0	S	3060757	                      Tupanvirus altamarinense
+  0.16	5	5	S1	2126984	                        Tupanvirus deep ocean
+  0.16	5	0	S	3060758	                      Tupanvirus salinum
+  0.16	5	5	S1	2126985	                        Tupanvirus soda lake
+  0.29	9	0	G	3080801	                    Moumouvirus
+  0.22	7	0	S	3080760	                      Moumouvirus goulettemassiliense
+  0.22	7	7	S1	1247379	                        Moumouvirus goulette
+  0.06	2	0	S	3080759	                      Moumouvirus australiense
+  0.06	2	2	S1	2109587	                        Moumouvirus australiensis
+  0.26	8	0	G	315393	                    Mimivirus
+  0.22	7	0	S	3047343	                      Mimivirus bradfordmassiliense
+  0.22	7	7	S1	212035	                        Acanthamoeba polyphaga mimivirus
+  0.03	1	0	G1	2501774	                      unclassified Mimivirus
+  0.03	1	1	S	1128151	                        Mimivirus terra2
+  0.16	5	0	G	3044693	                    Cotonvirus
+  0.16	5	0	S	3059904	                      Cotonvirus japonicum
+  0.16	5	5	S1	2811091	                        Cotonvirus japonicus
+  0.38	12	0	F1	1977630	                  Klosneuvirinae
+  0.19	6	0	G	2763561	                    Fadolivirus
+  0.19	6	6	S	3060017	                      Fadolivirus algeromassiliense
+  0.19	6	0	G	3044842	                    Theiavirus
+  0.19	6	0	S	3060737	                      Theiavirus salishense
+  0.19	6	6	S1	2024608	                        Bodo saltans virus
+  0.10	3	0	F1	3044638	                  Aliimimivirinae
+  0.10	3	0	G	3044800	                    Rheavirus
+  0.10	3	0	S	3047716	                      Rheavirus sinusmexicani
+  0.10	3	0	S1	1513235	                        Cafeteria roenbergensis virus
+  0.10	3	3	S2	693272	                          Cafeteria roenbergensis virus BV-PW1
+  0.26	8	0	O1	3700714	              Paramivirineae
+  0.22	7	0	F	3044476	                Schizomimiviridae
+  0.22	7	0	G	3044674	                  Biavirus
+  0.22	7	0	S	3059777	                    Biavirus raunefjordenense
+  0.22	7	7	S1	1499987	                      Prymnesium kappa virus
+  0.03	1	0	F	3044456	                Allomimiviridae
+  0.03	1	0	G	3044778	                  Oceanusvirus
+  0.03	1	0	S	3060432	                    Oceanusvirus kaneohense
+  0.03	1	1	S1	2060617	                      Tetraselmis virus 1
+  0.61	19	0	O	2732555	            Pimascovirales
+  0.26	8	0	F	10486	              Iridoviridae
+  0.13	4	0	F1	2017756	                Alphairidovirinae
+  0.13	4	0	G	10494	                  Lymphocystivirus
+  0.10	3	0	S	3430558	                    Lymphocystivirus micropogonias1
+  0.10	3	3	S1	2704413	                      Lymphocystis disease virus 4
+  0.03	1	0	G1	345690	                    unclassified Lymphocystivirus
+  0.03	1	1	S	1898060	                      Lymphocystis disease virus Sa
+  0.13	4	0	F1	2017757	                Betairidovirinae
+  0.13	4	0	G	10491	                  Chloriridovirus
+  0.13	4	0	S	3427926	                    Chloriridovirus wiseana1
+  0.13	4	0	S1	345195	                      Invertebrate iridescent virus 9
+  0.13	4	4	S2	68347	                        Wiseana iridescent virus
+  0.19	6	0	F	944644	              Marseilleviridae
+  0.13	4	0	G	1513458	                Marseillevirus
+  0.13	4	0	G1	1813598	                  unclassified Marseillevirus
+  0.03	1	1	S	1560514	                    Marseillevirus sp. 'Melbournevirus'
+  0.03	1	1	S	1720526	                    Golden Marseillevirus
+  0.03	1	1	S	1826170	                    Tokyovirus A1
+  0.03	1	1	S	1955558	                    Noumeavirus
+  0.06	2	0	G	3152990	                Losannavirus
+  0.03	1	0	S	1255301	                  Losannavirus tunisense
+  0.03	1	1	S1	1421067	                    Tunisvirus fontaine2
+  0.03	1	0	S	3430494	                  Losannavirus lausannense
+  0.03	1	1	S1	999883	                    Lausannevirus
+  0.13	4	0	O1	3421325	              Ocovirineae
+  0.10	3	0	F	3152140	                Orpheoviridae
+  0.10	3	0	G	3153020	                  Alphaorpheovirus
+  0.10	3	0	S	3426221	                    Alphaorpheovirus massiliense
+  0.10	3	3	S1	2023057	                      Orpheovirus IHUMI-LCC2
+  0.03	1	0	F	2023203	                Pithoviridae
+  0.03	1	0	F1	3424857	                  Orthopithovirinae
+  0.03	1	0	G	3153073	                    Alphapithovirus
+  0.03	1	0	S	3426242	                      Alphapithovirus siberiense
+  0.03	1	1	S1	1450746	                        Pithovirus sibericum
+  0.03	1	0	F	43682	              Ascoviridae
+  0.03	1	0	G	43680	                Ascovirus
+  0.03	1	0	S	3444724	                  Ascovirus hvav3a
+  0.03	1	1	S1	328614	                    Heliothis virescens ascovirus 3f
+  0.45	14	0	O	2732524	            Algavirales
+  0.45	14	0	F	10501	              Phycodnaviridae
+  0.16	5	0	G	181083	                Chlorovirus
+  0.10	3	0	G1	3700898	                  Alphachlorovirus
+  0.06	2	0	S	3427931	                    Chlorovirus vanettense
+  0.06	2	2	S1	10506	                      Paramecium bursaria Chlorella virus 1
+  0.03	1	0	S	3702707	                    Chlorovirus primosyngense
+  0.03	1	1	S1	1917232	                      Only Syngen Nebraska virus 5
+  0.03	1	0	G1	346674	                  unclassified Chlorovirus
+  0.03	1	1	S	380598	                    Paramecium bursaria Chlorella virus AR158
+  0.03	1	0	G1	3700929	                  Betachlorovirus
+  0.03	1	0	S	3427928	                    Chlorovirus conductrix
+  0.03	1	0	S1	381899	                      Paramecium bursaria Chlorella virus A1
+  0.03	1	1	S2	42683	                        Paramecium bursaria Chlorella virus CVA-1
+  0.13	4	0	G	181086	                Prymnesiovirus
+  0.13	4	0	G1	358403	                  unclassified Prymnesiovirus
+  0.10	3	3	S	2565304	                    Chrysochromulina parva virus
+  0.03	1	1	S	251749	                    Phaeocystis globosa virus
+  0.10	3	0	G	181084	                Prasinovirus
+  0.10	3	1	G1	880158	                  unclassified Prasinovirus
+  0.06	2	0	S	933845	                    Bathycoccus sp. RCC1105 virus BpV
+  0.06	2	2	S1	880159	                      Bathycoccus sp. RCC1105 virus BpV1
+  0.03	1	0	F1	455363	                unclassified Phycodnaviridae
+  0.03	1	1	S	455364	                  Chrysochromulina ericina virus
+  0.03	1	0	G	573012	                Raphidovirus
+  0.03	1	0	S	3432138	                  Raphidovirus japonicum
+  0.03	1	1	S1	97195	                    Heterosigma akashiwo virus 01
+  0.83	26	0	C	2732525	          Pokkesviricetes
+  0.80	25	0	O	2732527	            Chitovirales
+  0.80	25	0	F	10240	              Poxviridae
+  0.42	13	0	F1	10241	                Chordopoxvirinae
+  0.06	2	0	G	10242	                  Orthopoxvirus
+  0.06	2	0	S	3431484	                    Orthopoxvirus raccoonpox
+  0.06	2	2	S1	10256	                      Raccoonpox virus
+  0.06	2	0	G	10260	                  Avipoxvirus
+  0.03	1	0	S	3426550	                    Avipoxvirus fowlpox
+  0.03	1	1	S1	10261	                      Fowlpox virus
+  0.03	1	0	S	3426552	                    Avipoxvirus pigeonpox
+  0.03	1	1	S1	10264	                      Pigeonpox virus
+  0.06	2	1	G	10265	                  Capripoxvirus
+  0.03	1	0	S	3427719	                    Capripoxvirus sheeppox
+  0.03	1	1	S1	10266	                      Sheeppox virus
+  0.06	2	0	G	2005509	                  Centapoxvirus
+  0.06	2	0	S	3427842	                    Centapoxvirus microtuspox
+  0.06	2	0	S1	2734570	                      Murmansk microtuspox virus
+  0.06	2	2	S2	2025359	                        Murmansk poxvirus
+  0.03	1	0	G	10270	                  Leporipoxvirus
+  0.03	1	0	S	3430368	                    Leporipoxvirus shope
+  0.03	1	1	S1	10271	                      Rabbit fibroma virus
+  0.03	1	0	G	2733301	                  Vespertilionpoxvirus
+  0.03	1	0	S	3433200	                    Vespertilionpoxvirus eptesipox
+  0.03	1	1	S1	1329402	                      Eptesipox virus
+  0.03	1	0	G	2733300	                  Sciuripoxvirus
+  0.03	1	0	S	3432296	                    Sciuripoxvirus squirrelpox
+  0.03	1	1	S1	240426	                      Squirrelpox virus
+  0.03	1	0	G	10282	                  Yatapoxvirus
+  0.03	1	0	S	3433538	                    Yatapoxvirus tanapox
+  0.03	1	0	S1	99000	                      Tanapox virus
+  0.03	1	1	S2	132475	                        Yaba-like disease virus
+  0.03	1	0	G	2733297	                  Oryzopoxvirus
+  0.03	1	0	S	3431515	                    Oryzopoxvirus cotia
+  0.03	1	0	S1	39444	                      Cotia virus
+  0.03	1	1	S2	930275	                        Cotia virus SPAn232
+  0.38	12	0	F1	10284	                Entomopoxvirinae
+  0.26	8	1	G	10286	                  Betaentomopoxvirus
+  0.06	2	0	S	3427227	                    Betaentomopoxvirus cbiennis
+  0.06	2	2	S1	10288	                      Choristoneura biennis entomopoxvirus
+  0.06	2	0	S	3427230	                    Betaentomopoxvirus mseparata
+  0.06	2	0	S1	1179664	                      Mythimna separata entomopoxvirus
+  0.06	2	2	S2	1293572	                        Mythimna separata entomopoxvirus 'L'
+  0.03	1	1	S	28321	                    Betaentomopoxvirus amoorei
+  0.03	1	0	S	1993630	                    Betaentomopoxvirus ahonmai
+  0.03	1	1	S1	1293540	                      Adoxophyes honmai entomopoxvirus 'L'
+  0.03	1	0	S	3427229	                    Betaentomopoxvirus crosaceana
+  0.03	1	0	S1	1993631	                      Choristoneura rosaceana entomopoxvirus
+  0.03	1	1	S2	1293539	                        Choristoneura rosaceana entomopoxvirus 'L'
+  0.10	3	0	G	2733302	                  Deltaentomopoxvirus
+  0.10	3	0	S	3428200	                    Deltaentomopoxvirus msanguinipes
+  0.10	3	3	S1	83191	                      Melanoplus sanguinipes entomopoxvirus
+  0.03	1	0	G	62098	                  Alphaentomopoxvirus
+  0.03	1	1	S	62099	                    Alphaentomopoxvirus acuprea
+  0.03	1	0	O	2732526	            Asfuvirales
+  0.03	1	0	F	137992	              Asfarviridae
+  0.03	1	0	G	39743	                Asfivirus
+  0.03	1	0	S	3426474	                  Asfivirus haemorrhagiae
+  0.03	1	1	S1	10497	                    African swine fever virus
+  0.16	5	0	P	2732008	        Preplasmiviricota
+  0.10	3	0	P1	3412694	          Polisuviricotina
+  0.06	2	0	C	3412728	            Virophaviricetes
+  0.03	1	0	O	2732556	              Priklausovirales
+  0.03	1	0	F	3152138	                Omnilimnoviroviridae
+  0.03	1	0	G	3153018	                  Panaquavirovirus
+  0.03	1	0	S	3431349	                    Panaquavirovirus qinghaense
+  0.03	1	1	S1	1516115	                      Qinghai Lake virophage
+  0.03	1	0	O	3151842	              Mividavirales
+  0.03	1	0	F	3152152	                Sputniviroviridae
+  0.03	1	0	G	1932924	                  Sputnikvirus
+  0.03	1	0	S	3432578	                    Sputnikvirus mimiviri
+  0.03	1	0	S1	1932927	                      Mimivirus-dependent virus Sputnik
+  0.03	1	1	S2	543939	                        Sputnik virophage
+  0.03	1	0	C	3412727	            Pharingeaviricetes
+  0.03	1	0	O	2732559	              Rowavirales
+  0.03	1	0	F	10508	                Adenoviridae
+  0.03	1	0	G	10509	                  Mastadenovirus
+  0.03	1	0	S	3241408	                    Mastadenovirus bosprimum
+  0.03	1	1	S1	129953	                      Bovine mastadenovirus A
+  0.06	2	0	P1	3412695	          Prepoliviricotina
+  0.06	2	0	C	2732529	            Tectiliviricetes
+  0.06	2	0	O	2732558	              Kalamavirales
+  0.06	2	0	F	10656	                Tectiviridae
+  0.03	1	0	G	2169670	                  Betatectivirus
+  0.03	1	0	S	2169760	                    Betatectivirus Wip1
+  0.03	1	1	S1	663237	                      Bacillus phage Wip1
+  0.03	1	0	G	2842639	                  Deltatectivirus
+  0.03	1	0	S	2846397	                    Deltatectivirus forthebois
+  0.03	1	1	S1	2562185	                      Streptomyces phage Forthebois
+  2.40	75	0	R2	2559587	    Riboviria
+  2.21	69	1	K	2732396	      Orthornavirae
+  1.25	39	0	P	2497569	        Negarnaviricota
+  0.64	20	0	P1	2497570	          Haploviricotina
+  0.64	20	0	C	2497574	            Monjiviricetes
+  0.61	19	0	O	11157	              Mononegavirales
+  0.42	13	0	F	11158	                Paramyxoviridae
+  0.26	8	0	F1	2560069	                  Avulavirinae
+  0.26	8	0	G	2560194	                    Orthoavulavirus
+  0.26	8	0	S	3051383	                      Orthoavulavirus newyorkense
+  0.26	8	8	S1	2560326	                        avian paramyxovirus 9
+  0.06	2	0	F1	2560076	                  Orthoparamyxovirinae
+  0.03	1	0	G	2560185	                    Narmovirus
+  0.03	1	0	S	3052351	                      Narmovirus mossmanense
+  0.03	1	1	S1	241630	                        Mossman virus
+  0.03	1	0	G	3153023	                    Parajeilongvirus
+  0.03	1	0	S	3431373	                      Parajeilongvirus hipposideri
+  0.03	1	1	S1	2853284	                        Hipposideros bat paramyxovirus
+  0.03	1	0	F1	336871	                  unclassified Paramyxoviridae
+  0.03	1	1	S	2486281	                    Feline paramyxovirus 163
+  0.03	1	0	F1	3152209	                  Feraresvirinae
+  0.03	1	0	G	186938	                    Respirovirus
+  0.03	1	0	S	3049952	                      Respirovirus laryngotracheitidis
+  0.03	1	1	S1	12730	                        Human respirovirus 1
+  0.03	1	0	F1	3152219	                  Kamposvirinae
+  0.03	1	0	G	3152919	                    Hippocavirus
+  0.03	1	0	S	3429281	                      Hippocavirus hippocampi
+  0.03	1	1	S1	3038090	                        Hippocampus erectus paramyxovirus 1
+  0.19	6	0	F	11270	                Rhabdoviridae
+  0.10	3	0	F1	2842408	                  Betarhabdovirinae
+  0.06	2	0	G	2733245	                    Alphanucleorhabdovirus
+  0.06	2	2	S	3426220	                      Alphanucleorhabdovirus xinjianensis
+  0.03	1	0	G	3424891	                    Betacytorhabdovirus
+  0.03	1	0	S	3427212	                      Betacytorhabdovirus rudbeckiae
+  0.03	1	1	S1	2971904	                        rudbeckia virus 1
+  0.06	2	0	F1	2842407	                  Alpharhabdovirinae
+  0.06	2	0	G	1299306	                    Tibrovirus
+  0.03	1	1	S	1987017	                      Tibrovirus congo
+  0.03	1	0	S	1987018	                      Tibrovirus alphaekpoma
+  0.03	1	1	S1	1987020	                        Ekpoma virus 1
+  0.03	1	0	F1	2842415	                  Gammarhabdovirinae
+  0.03	1	0	G	186778	                    Novirhabdovirus
+  0.03	1	0	S	1980916	                      Novirhabdovirus piscine
+  0.03	1	1	S1	1147160	                        Viral hemorrhagic septicemia virus Fil3
+  0.03	1	0	O	2499407	              Jingchuvirales
+  0.03	1	0	F	2501952	                Chuviridae
+  0.03	1	0	G	2842604	                  Chuvivirus
+  0.03	1	0	S	2843948	                    Chuvivirus canceris
+  0.03	1	1	S1	1608092	                      Wenzhou crab virus 2
+  0.61	19	0	P1	2497571	          Polyploviricotina
+  0.61	19	0	C	3151693	            Bunyaviricetes
+  0.38	12	0	O	3151839	              Hareavirales
+  0.35	11	0	F	1980418	                Phenuiviridae
+  0.22	7	0	G	2560118	                  Coguvirus
+  0.22	7	0	S	3059895	                    Coguvirus chinense
+  0.22	7	7	S1	2894929	                      Brassica campestris chinensis coguvirus 1
+  0.06	2	0	G	1980421	                  Phasivirus
+  0.06	2	2	S	3052627	                    Phasivirus baduense
+  0.03	1	0	G	1980420	                  Goukovirus
+  0.03	1	0	S	3060023	                    Goukovirus ceraphri
+  0.03	1	1	S1	2984168	                      Ceraphron bunya-like virus
+  0.03	1	0	G	2501978	                  Hudovirus
+  0.03	1	0	S	3052250	                    Hudovirus lepidopteris
+  0.03	1	1	S1	1922903	                      Hubei lepidoptera virus 1
+  0.03	1	0	F	11617	                Arenaviridae
+  0.03	1	0	G	1653394	                  Mammarenavirus
+  0.03	1	0	S	3052316	                    Mammarenavirus lunkense
+  0.03	1	1	S1	1134579	                      Lunk virus NKS-1
+  0.22	7	0	O	3151837	              Elliovirales
+  0.10	3	0	F	1980416	                Peribunyaviridae
+  0.10	3	0	G	11572	                  Orthobunyavirus
+  0.03	1	1	S	3052395	                    Orthobunyavirus guajaraense
+  0.03	1	0	S	3052381	                    Orthobunyavirus bunyamweraense
+  0.03	1	1	S1	35304	                      Bunyamwera virus
+  0.03	1	0	S	3052372	                    Orthobunyavirus batamaense
+  0.03	1	1	S1	611709	                      Batama virus
+  0.06	2	0	F	1980413	                Hantaviridae
+  0.06	2	0	F1	2560074	                  Mammantavirinae
+  0.06	2	0	G	2501367	                    Mobatvirus
+  0.06	2	0	S	3430915	                      Mobatvirus robinaense
+  0.06	2	2	S1	3052494	                        Orthohantavirus robinaense
+  0.03	1	0	F	1980412	                Fimoviridae
+  0.03	1	0	G	675845	                  Emaravirus
+  0.03	1	0	S	3059982	                    Emaravirus vitis
+  0.03	1	1	S1	2812031	                      Vitis emaravirus
+  0.03	1	0	F	1980419	                Tospoviridae
+  0.03	1	0	G	2560196	                  Orthotospovirus
+  0.03	1	0	S	3052581	                    Orthotospovirus phaseolinecrotessellati
+  0.03	1	1	S1	1033976	                      Bean necrotic mosaic virus
+  0.42	13	0	P	2732408	        Pisuviricota
+  0.22	7	0	C	2732506	          Pisoniviricetes
+  0.16	5	0	O	464095	            Picornavirales
+  0.06	2	0	F	12058	              Picornaviridae
+  0.06	2	0	F1	2946640	                Paavivirinae
+  0.03	1	0	G	1511771	                  Avisivirus
+  0.03	1	0	G1	2080833	                    unclassified Avisivirus
+  0.03	1	1	S	1766559	                      Avisivirus Pf-CHK1/AsV
+  0.03	1	0	G	1755589	                  Kunsagivirus
+  0.03	1	0	S	3430304	                    Kunsagivirus bacameba
+  0.03	1	1	S1	2169965	                      Kunsagivirus B
+  0.06	2	0	F	675072	              Secoviridae
+  0.03	1	0	F1	675075	                Comovirinae
+  0.03	1	0	G	12269	                  Fabavirus
+  0.03	1	0	S	3048288	                    Fabavirus pruni
+  0.03	1	1	S1	1855510	                      Prunus virus F
+  0.03	1	0	G	2948915	                Stralarivirus
+  0.03	1	0	S	3052753	                  Stralarivirus fragariae
+  0.03	1	1	S1	28351	                    Strawberry latent ringspot virus
+  0.03	1	0	F	232795	              Dicistroviridae
+  0.03	1	0	G	144051	                Cripavirus
+  0.03	1	0	S	3047774	                  Cripavirus grylli
+  0.03	1	1	S1	12136	                    Cricket paralysis virus
+  0.06	2	0	O	76804	            Nidovirales
+  0.03	1	0	O1	2499400	              Mesnidovirineae
+  0.03	1	0	F	2501983	                Medioniviridae
+  0.03	1	0	F1	2507288	                  Medionivirinae
+  0.03	1	0	G	2507289	                    Turrinivirus
+  0.03	1	0	G1	2509472	                      Beturrivirus
+  0.03	1	0	S	3433735	                        Turrinivirus turritellae
+  0.03	1	0	S1	2507290	                          Turrinivirus 1
+  0.03	1	1	S2	1922350	                            Beihai Nido-like virus 1
+  0.03	1	0	O1	2499403	              Tornidovirineae
+  0.03	1	0	F	2508209	                Tobaniviridae
+  0.03	1	0	F1	2508240	                  Serpentovirinae
+  0.03	1	0	G	2733267	                    Lyctovirus
+  0.03	1	0	G1	2949531	                      Chalatovirus
+  0.03	1	0	S	2956139	                        Lyctovirus alpa
+  0.03	1	1	S1	2806429	                          Veiled chameleon serpentovirus A
+  0.16	5	0	C	2732507	          Stelpaviricetes
+  0.13	4	0	O	2732550	            Patatavirales
+  0.13	4	0	F	39729	              Potyviridae
+  0.13	4	0	G	12195	                Potyvirus
+  0.03	1	0	S	3240559	                  Potyvirus melozonati
+  0.03	1	0	S1	2560840	                    Wild melon banding virus
+  0.03	1	1	S2	2018313	                      Wild melon vein banding virus
+  0.03	1	1	S	3240558	                  Potyvirus malvae
+  0.03	1	0	S	3240578	                  Potyvirus paris
+  0.03	1	1	S1	2730579	                    Paris virus 1
+  0.03	1	0	S	3240532	                  Potyvirus glycitessellati
+  0.03	1	1	S1	12222	                    Soybean mosaic virus
+  0.03	1	0	O	3700709	            Hypofuvirales
+  0.03	1	0	F	39748	              Hypoviridae
+  0.03	1	0	G	2948923	                Thetahypovirus
+  0.03	1	0	S	2956521	                  Thetahypovirus sclerotiniae
+  0.03	1	1	S1	1423347	                    Sclerotinia sclerotiorum hypovirus 2
+  0.03	1	0	C	2732505	          Duplopiviricetes
+  0.03	1	0	O	2732549	            Durnavirales
+  0.03	1	0	F	11012	              Partitiviridae
+  0.03	1	0	G	1511809	                Betapartitivirus
+  0.03	1	0	S	3427262	                  Betapartitivirus trifolii
+  0.03	1	1	S1	1323525	                    White clover cryptic virus 2
+  0.29	9	0	P	2732406	        Kitrinoviricota
+  0.19	6	0	C	2732461	          Alsuviricetes
+  0.10	3	0	O	675063	            Tymovirales
+  0.06	2	0	F	675064	              Alphaflexiviridae
+  0.06	2	0	G	12176	                Potexvirus
+  0.06	2	0	S	3433851	                  Potexvirus marmormanihotis
+  0.06	2	2	S1	39046	                    Cassava common mosaic virus
+  0.03	1	0	F	675068	              Betaflexiviridae
+  0.03	1	0	F1	1914297	                Quinvirinae
+  0.03	1	0	G	12163	                  Carlavirus
+  0.03	1	0	S	3427755	                    Carlavirus epsilonsambuci
+  0.03	1	0	S1	2169803	                      Sambucus virus E
+  0.03	1	1	S2	1569056	                        Elderberry carlavirus E
+  0.10	3	0	O	2732544	            Martellivirales
+  0.06	2	0	F	564644	              Endornaviridae
+  0.06	2	0	G	2003394	                Alphaendornavirus
+  0.06	2	0	S	3426188	                  Alphaendornavirus rhizosolani
+  0.06	2	0	S1	2734348	                    Rhizoctonia solani alphaendornavirus 2
+  0.06	2	2	S2	1807787	                      Rhizoctonia solani endornavirus 2
+  0.03	1	0	F	69973	              Closteroviridae
+  0.03	1	0	G	12160	                Closterovirus
+  0.03	1	0	S	3428010	                  Closterovirus rehmanniae
+  0.03	1	1	S1	2316740	                    Rehmannia virus 1
+  0.10	3	0	C	2732462	          Flasuviricetes
+  0.10	3	0	O	2732545	            Amarillovirales
+  0.06	2	0	F	11050	              Flaviviridae
+  0.03	1	0	F1	38144	                unclassified Flaviviridae
+  0.03	1	0	F2	2982806	                  Jingmenvirus group
+  0.03	1	1	S	1746071	                    Wuhan flea virus
+  0.03	1	0	G	3044782	                Orthoflavivirus
+  0.03	1	0	G1	3076163	                  unclassified Orthoflavivirus
+  0.03	1	1	S	985683	                    Donggang virus
+  0.03	1	0	F	3700694	              Pestiviridae
+  0.03	1	0	G	11095	                Orthopestivirus
+  0.03	1	0	S	3060548	                  Orthopestivirus scotophili
+  0.03	1	1	S1	2487338	                    Bat pestivirus BtSk-PestV-1/GX2017
+  0.16	5	0	P	2732405	        Duplornaviricota
+  0.16	5	0	C	2732459	          Resentoviricetes
+  0.16	5	0	O	2732541	            Reovirales
+  0.13	4	0	F	2946186	              Sedoreoviridae
+  0.03	1	0	G	10892	                Orbivirus
+  0.03	1	0	S	3431251	                  Orbivirus palyamense
+  0.03	1	1	S1	40059	                    Palyam virus
+  0.03	1	0	G	10912	                Rotavirus
+  0.03	1	0	S	3432201	                  Rotavirus lambdagastroenteritidis
+  0.03	1	1	S1	2682576	                    Rotavirus L
+  0.03	1	0	G	208294	                Seadornavirus
+  0.03	1	0	S	3240447	                  Seadornavirus bannaense
+  0.03	1	0	S1	77763	                    Banna virus
+  0.03	1	1	S2	649604	                      Banna virus strain JKT-6423
+  0.03	1	0	G	699182	                Mimoreovirus
+  0.03	1	0	S	3430880	                  Mimoreovirus micromonadis
+  0.03	1	1	S1	338781	                    Micromonas pusilla reovirus
+  0.03	1	0	F	2946187	              Spinareoviridae
+  0.03	1	0	G	10882	                Orthoreovirus
+  0.03	1	0	S	3431499	                  Orthoreovirus reptilis
+  0.03	1	1	S1	226613	                    Reptilian orthoreovirus
+  0.06	2	0	P	2732407	        Lenarviricota
+  0.06	2	0	C	2842243	          Leviviricetes
+  0.03	1	0	O	2842247	            Norzivirales
+  0.03	1	0	F	2842319	              Fiersviridae
+  0.03	1	0	G	2842943	                Paysduvirus
+  0.03	1	0	S	2845773	                  Paysduvirus asiocola
+  0.03	1	1	S1	2786475	                    ssRNA phage SRR5467137_1
+  0.03	1	0	O	2842249	            Timlovirales
+  0.03	1	0	F	2842332	              Steitzviridae
+  0.03	1	0	G	2843093	                Tikiyavirus
+  0.03	1	0	S	3432825	                  Tikiyavirus geoenecus
+  0.03	1	0	S1	2846001	                    Pujohnavirus geoenecus
+  0.03	1	1	S2	2786375	                      ssRNA phage Gerhypos.4_9
+  0.16	5	0	R3	2585030	      unclassified Riboviria
+  0.16	5	0	R4	1922348	        unclassified RNA viruses ShiM-2016
+  0.06	2	2	S	1923562	          Wenzhou crab virus 5
+  0.03	1	1	S	1923249	          Hubei tetragnatha maxillosa virus 7
+  0.03	1	1	S	1923449	          Shahe picorna-like virus 6
+  0.03	1	1	S	1923164	          Hubei picorna-like virus 8
+  0.03	1	0	K	2732397	      Pararnavirae
+  0.03	1	0	P	2732409	        Artverviricota
+  0.03	1	0	C	2732514	          Revtraviricetes
+  0.03	1	0	O	2732515	            Blubervirales
+  0.03	1	0	F	10404	              Hepadnaviridae
+  0.03	1	0	G	10437	                Avihepadnavirus
+  0.03	1	0	S	3426542	                  Avihepadnavirus anatigruidae
+  0.03	1	1	S1	12639	                    Duck hepatitis B virus
+  0.87	27	0	C	2840056	    Naldaviricetes
+  0.87	27	0	O	2840070	      Lefavirales
+  0.67	21	0	F	10442	        Baculoviridae
+  0.45	14	1	G	558016	          Alphabaculovirus
+  0.10	3	0	S	2955239	            Alphabaculovirus dijunonis
+  0.10	3	3	S1	2594175	              Dione juno nucleopolyhedrovirus
+  0.10	3	0	S	3047737	            Alphabaculovirus capomonae
+  0.10	3	3	S1	1850906	              Catopsilia pomona nucleopolyhedrovirus
+  0.06	2	0	S	3078442	            Alphabaculovirus speridaniae
+  0.06	2	2	S1	2315721	              Spodoptera eridania nucleopolyhedrovirus
+  0.06	2	0	G1	745176	            unclassified Alphabaculovirus
+  0.03	1	1	S	10454	              Spodoptera exigua multiple nucleopolyhedrovirus
+  0.03	1	1	S	307461	              Apocheima cinerarium nucleopolyhedrovirus
+  0.03	1	0	S	3048363	            Alphabaculovirus thorichlaceae
+  0.03	1	1	S1	101850	              Thysanoplusia orichalcea nucleopolyhedrovirus
+  0.03	1	0	S	3059716	            Alphabaculovirus travishnous
+  0.03	1	1	S1	2863583	              Trabala vishnou gigantina nucleopolyhedrovirus
+  0.03	1	0	S	3048188	            Alphabaculovirus lydisparis
+  0.03	1	1	S1	10449	              Lymantria dispar multiple nucleopolyhedrovirus
+  0.19	6	1	G	558017	          Betabaculovirus
+  0.06	2	0	S	3051997	            Betabaculovirus chofumiferanae
+  0.06	2	2	S1	56947	              Choristoneura fumiferana granulovirus
+  0.03	1	1	S	362830	            Betabaculovirus arrapae
+  0.03	1	0	S	3047764	            Betabaculovirus alterclanastomosis
+  0.03	1	1	S1	1986290	              Clostera anastomosis granulovirus B
+  0.03	1	0	S	3047795	            Betabaculovirus disaccharalis
+  0.03	1	1	S1	1675862	              Diatraea saccharalis granulovirus
+  0.03	1	0	G	558018	          Gammabaculovirus
+  0.03	1	0	S	3060014	            Gammabaculovirus neabietis
+  0.03	1	1	S1	204507	              Neodiprion abietis nucleopolyhedrovirus
+  0.16	5	0	F	1511852	        Nudiviridae
+  0.06	2	0	G	1511853	          Alphanudivirus
+  0.03	1	0	S	3047810	            Alphanudivirus droinnubilae
+  0.03	1	1	S1	2057187	              Drosophila innubila nudivirus
+  0.03	1	0	S	3051616	            Alphanudivirus dromelanogasteris
+  0.03	1	1	S1	1654582	              Kallithea virus
+  0.03	1	0	G	1511854	          Betanudivirus
+  0.03	1	0	S	3052000	            Betanudivirus hezeae
+  0.03	1	1	S1	1128424	              Helicoverpa zea nudivirus 2
+  0.03	1	0	G	2842638	          Deltanudivirus
+  0.03	1	0	S	3048365	            Deltanudivirus tipoleraceae
+  0.03	1	1	S1	1546257	              Tipula oleracea nudivirus
+  0.03	1	0	G	2842693	          Gammanudivirus
+  0.03	1	0	S	3047953	            Gammanudivirus hogammari
+  0.03	1	1	S1	2509616	              Homarus gammarus nudivirus
+  0.03	1	0	F	3424648	        Filamentoviridae
+  0.03	1	0	G	3425038	          Alphafilamentovirus
+  0.03	1	0	S	3426192	            Alphafilamentovirus leboulardi
+  0.03	1	1	S1	552509	              Leptopilina boulardi filamentous virus
+  0.64	20	0	R2	12429	    unclassified viruses
+  0.51	16	0	R3	2204151	      unclassified DNA viruses
+  0.51	16	0	R4	51368	        unclassified dsDNA viruses
+  0.48	15	0	G	2060084	          Pandoravirus
+  0.26	8	8	S	1605721	            Pandoravirus inopinatum
+  0.10	3	3	S	1349410	            Pandoravirus salinus
+  0.10	3	3	S	2107707	            Pandoravirus macleodensis
+  0.03	1	1	S	2107709	            Pandoravirus quercus
+  0.03	1	1	S	1100043	          Apis mellifera filamentous virus
+  0.06	2	2	S	1608440	      Chimeric virus 14
+  0.03	1	1	S	1958786	      Bat badicivirus 2
+  0.03	1	1	S	1678078	      Mollivirus sibericum
+  0.29	9	0	G	1232647	    Dinodnavirus
+  0.29	9	9	S	650121	      Dinodnavirus heterocapsae
+  0.26	8	0	R2	2731342	    Floreoviria
+  0.22	7	0	K	2732092	      Shotokuvirae
+  0.13	4	0	P	2732416	        Cressdnaviricota
+  0.06	2	0	C	2732423	          Arfiviricetes
+  0.03	1	0	O	2732536	            Cirlivirales
+  0.03	1	0	F	39724	              Circoviridae
+  0.03	1	0	G	742914	                Cyclovirus
+  0.03	1	0	S	3059916	                  Cyclovirus cervienka
+  0.03	1	1	S1	2886402	                    robinz virus RP_736
+  0.03	1	0	O	3151838	            Gredzevirales
+  0.03	1	0	F	3152142	              Ouroboviridae
+  0.03	1	0	G	3153054	                Telemovirus
+  0.03	1	1	S	3432711	                  Telemovirus vaitis
+  0.06	2	0	C	2732424	          Repensiviricetes
+  0.06	2	0	O	2732539	            Geplafuvirales
+  0.03	1	0	F	10811	              Geminiviridae
+  0.03	1	0	G	10813	                Curtovirus
+  0.03	1	0	S	3428158	                  Curtovirus spinaciae
+  0.03	1	1	S1	873160	                    Spinach severe curly top virus
+  0.03	1	0	F	1910928	              Genomoviridae
+  0.03	1	0	G	1542744	                Gemycircularvirus
+  0.03	1	0	S	2844500	                  Gemycircularvirus oltre1
+  0.03	1	1	S1	2518602	                    Olive associated gemycircularvirus 1
+  0.10	3	0	P	2732415	        Cossaviricota
+  0.06	2	0	C	2732421	          Papovaviricetes
+  0.06	2	0	O	2732533	            Zurhausenvirales
+  0.06	2	0	F	151340	              Papillomaviridae
+  0.06	2	0	F1	2169595	                Firstpapillomavirinae
+  0.03	1	0	G	325455	                  Gammapapillomavirus
+  0.03	1	0	S	333928	                    Gammapapillomavirus 2
+  0.03	1	1	S1	40538	                      Human papillomavirus type 48
+  0.03	1	0	G	1513239	                  Dyolambdapapillomavirus
+  0.03	1	0	S	1513248	                    Dyolambdapapillomavirus 1
+  0.03	1	1	S1	759701	                      Bettongia penicillata papillomavirus 1
+  0.03	1	0	C	2732422	          Quintoviricetes
+  0.03	1	0	O	2732534	            Piccovirales
+  0.03	1	0	F	10780	              Parvoviridae
+  0.03	1	0	F1	40120	                Densovirinae
+  0.03	1	0	G	40122	                  Iteradensovirus
+  0.03	1	0	S	3052257	                    Iteradensovirus lepidopteran3
+  0.03	1	1	S1	292208	                      Dendrolimus punctatus densovirus
+  0.03	1	0	K	2732091	      Sangervirae
+  0.03	1	0	P	2732412	        Phixviricota
+  0.03	1	0	C	10841	          Microviricetes
+  0.03	1	0	C1	117574	            unclassified Microviridae
+  0.03	1	1	S	2219136	              Alces alces faeces associated microvirus MP15 5067
+  0.22	7	0	F	2946196	    Polydnaviriformidae
+  0.22	7	0	G	2948762	      Ichnoviriform
+  0.22	7	7	S	265522	        Ichnoviriform fugitivi
+  0.10	3	0	F	1993640	    Tolecusatellitidae
+  0.10	3	0	G	190729	      Betasatellite
+  0.03	1	0	G1	2670808	        unclassified Betasatellite
+  0.03	1	1	S	447603	          Erectites yellow mosaic virus satellite DNA beta
+  0.03	1	0	S	3427364	        Betasatellite rosae
+  0.03	1	1	S1	875325	          Rose leaf curl betasatellite
+  0.03	1	0	S	3427375	        Betasatellite solanibangalorense
+  0.03	1	1	S1	2010331	          Tomato leaf curl Bangalore betasatellite
+  0.06	2	0	R2	2840022	    Adnaviria
+  0.06	2	0	K	2840023	      Zilligvirae
+  0.06	2	0	P	2840024	        Taleaviricota
+  0.06	2	0	C	2841637	          Tokiviricetes
+  0.06	2	0	O	1511857	            Ligamenvirales
+  0.03	1	0	F	157897	              Rudiviridae
+  0.03	1	1	G	2843109	                Usarudivirus
+  0.03	1	0	F	2946183	              Ungulaviridae
+  0.03	1	0	G	2948650	                Captovirus
+  0.03	1	0	S	3427721	                  Captovirus yellowstonense
+  0.03	1	1	S1	235266	                    Captovirus AFV1
